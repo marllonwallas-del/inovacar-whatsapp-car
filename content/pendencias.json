@@ -1,0 +1,300 @@
+{
+  "versao": "0.1.0",
+  "revisar": true,
+  "aviso_revisao": "Conteúdo de protótipo. Precisa de revisão jurídica e técnica (SFB/MGI, órgão estadual) antes de uso real. Passos do MIR e do Sicar são genéricos. Não citar artigos de lei sem conferir.",
+  "referencia_geral": "Lei 12.651/2012 (Código Florestal)",
+  "gatilhos_genericos": {
+    "sobrepos": "sobreposicao_imovel"
+  },
+  "ajuda_gratuita": {
+    "padrao": [
+      "O sindicato rural ou o sindicato dos trabalhadores rurais da sua cidade.",
+      "O órgão de assistência técnica e extensão rural do seu estado. [VERIFICAR nome e contato por UF]",
+      "A secretaria de agricultura ou de meio ambiente da sua cidade."
+    ],
+    "PE": [
+      "O IPA, Instituto Agronômico de Pernambuco, que faz a extensão rural no estado. [VERIFICAR contato do escritório local]",
+      "O sindicato rural ou o sindicato dos trabalhadores rurais da sua cidade.",
+      "A secretaria de agricultura ou de meio ambiente da sua cidade."
+    ]
+  },
+  "tipos": [
+    {
+      "id": "sobreposicao_ti",
+      "nome": "Sobreposição com Terra Indígena",
+      "revisar": true,
+      "palavras_chave": [
+        "terra indigena",
+        "terras indigenas",
+        "territorio indigena",
+        "re:\\bti\\b",
+        "funai"
+      ],
+      "significa": [
+        "Parte do seu imóvel aparece dentro de uma terra indígena.",
+        "Esse é um caso sério e precisa de ajuda de um técnico.",
+        "Pode ser um erro no desenho do imóvel."
+      ],
+      "o_que_fazer": [
+        "Não apague nem mude nada com pressa.",
+        "Abra o app Meu Imóvel Rural, o MIR, ou o site do Sicar, e veja no mapa onde fica a sobreposição.",
+        "Procure um técnico de extensão rural ou o sindicato antes de responder.",
+        "Com ajuda, confira o limite do imóvel e responda a notificação.",
+        "Envie e guarde o comprovante."
+      ],
+      "referencias": [
+        "Lei 12.651/2012 (Código Florestal) [VERIFICAR]",
+        "Normas sobre terras indígenas [VERIFICAR]"
+      ]
+    },
+    {
+      "id": "sobreposicao_uc",
+      "nome": "Sobreposição com Unidade de Conservação",
+      "revisar": true,
+      "palavras_chave": [
+        "unidade de conservacao",
+        "unidades de conservacao",
+        "re:\\buc\\b",
+        "parque nacional",
+        "parque estadual",
+        "reserva biologica",
+        "estacao ecologica",
+        "area de protecao ambiental",
+        "re:\\bapa\\b"
+      ],
+      "significa": [
+        "Parte do seu imóvel aparece dentro de uma área protegida pelo governo, como um parque ou uma reserva.",
+        "Nessas áreas o uso da terra pode ter regras especiais.",
+        "Às vezes é só um erro no desenho do imóvel."
+      ],
+      "o_que_fazer": [
+        "Abra o app Meu Imóvel Rural, o MIR, ou o site do Sicar, e entre com a sua conta gov.br.",
+        "Abra a notificação e veja no mapa a parte que fica na área protegida.",
+        "Confira se o limite do seu imóvel está certo. Se estiver errado, corrija.",
+        "Se estiver certo, responda a notificação e junte os documentos que tiver.",
+        "Envie e guarde o comprovante."
+      ],
+      "referencias": [
+        "Lei 12.651/2012 (Código Florestal) [VERIFICAR]",
+        "Regras da Unidade de Conservação [VERIFICAR qual unidade]"
+      ]
+    },
+    {
+      "id": "sobreposicao_imovel",
+      "nome": "Sobreposição com outro imóvel",
+      "revisar": true,
+      "palavras_chave": [
+        "outro imovel",
+        "outros imoveis",
+        "imovel vizinho",
+        "imoveis vizinhos",
+        "vizinho",
+        "sobreposicao entre imoveis",
+        "sobreposicao com imovel",
+        "car de terceiro"
+      ],
+      "significa": [
+        "O desenho do seu imóvel no CAR ocupa a mesma área de outro imóvel.",
+        "Pode ser um erro no seu desenho ou no do vizinho.",
+        "Isso não quer dizer que você perdeu a terra."
+      ],
+      "o_que_fazer": [
+        "Abra o app Meu Imóvel Rural, o MIR, e entre com a sua conta gov.br.",
+        "Escolha o seu imóvel e abra a notificação.",
+        "Veja no mapa onde fica a parte sobreposta.",
+        "Se o seu desenho estiver certo, responda e explique. Se estiver errado, corrija o limite.",
+        "Envie e guarde o comprovante. Se puder, converse com o vizinho."
+      ],
+      "referencias": [
+        "Lei 12.651/2012 (Código Florestal) [VERIFICAR]"
+      ]
+    },
+    {
+      "id": "app",
+      "nome": "Área de Preservação Permanente, a APP",
+      "revisar": true,
+      "palavras_chave": [
+        "preservacao permanente",
+        "re:\\bapps?\\b(?!\\s*(meu|do car|oficial|mir|no celular))",
+        "mata ciliar",
+        "margem de rio",
+        "margem do rio",
+        "beira de rio",
+        "beira do rio",
+        "nascente",
+        "olho d'agua",
+        "topo de morro",
+        "vereda"
+      ],
+      "significa": [
+        "APP é uma área que a lei manda proteger, como a beira de rio, a nascente e o topo de morro.",
+        "A notificação pode dizer que falta marcar a APP no mapa, ou que ela está marcada errada.",
+        "Para o pequeno imóvel, a lei pode pedir uma faixa menor de proteção. [VERIFICAR regra aplicável]"
+      ],
+      "o_que_fazer": [
+        "Abra o app Meu Imóvel Rural, o MIR, e entre com a sua conta gov.br.",
+        "Abra a notificação e veja no mapa onde está a APP.",
+        "Confira se os rios, as nascentes e as lagoas estão no lugar certo.",
+        "Se o sistema propôs uma correção automática, você pode concordar ou contestar.",
+        "Envie e guarde o comprovante."
+      ],
+      "referencias": [
+        "Lei 12.651/2012 (Código Florestal) [VERIFICAR]"
+      ]
+    },
+    {
+      "id": "reserva_legal",
+      "nome": "Reserva Legal",
+      "revisar": true,
+      "palavras_chave": [
+        "reserva legal",
+        "re:\\brl\\b",
+        "deficit de reserva",
+        "compensacao de reserva",
+        "area de reserva"
+      ],
+      "significa": [
+        "Reserva Legal é uma parte do imóvel que deve ficar com vegetação nativa.",
+        "A notificação pode dizer que a Reserva Legal não foi marcada, ou que ficou menor do que a lei pede.",
+        "O tamanho muda conforme a região. [VERIFICAR percentual do bioma]"
+      ],
+      "o_que_fazer": [
+        "Abra o app Meu Imóvel Rural, o MIR, e entre com a sua conta gov.br.",
+        "Abra a notificação e veja no mapa a área da Reserva Legal.",
+        "Marque ou corrija a área da Reserva Legal, se for o caso.",
+        "Se faltar área, pergunte a um técnico sobre o PRA, o Programa de Regularização Ambiental.",
+        "Envie e guarde o comprovante."
+      ],
+      "referencias": [
+        "Lei 12.651/2012 (Código Florestal) [VERIFICAR]"
+      ]
+    },
+    {
+      "id": "vegetacao_nativa",
+      "nome": "Vegetação nativa",
+      "revisar": true,
+      "palavras_chave": [
+        "vegetacao nativa",
+        "remanescente",
+        "mata nativa",
+        "caatinga",
+        "desmatamento",
+        "supressao",
+        "cobertura vegetal",
+        "cobertura do solo"
+      ],
+      "significa": [
+        "Vegetação nativa é o mato natural da região, como a caatinga.",
+        "A notificação pode dizer que a área de mato nativo no mapa não bate com a imagem de satélite.",
+        "Também pode apontar mato que foi derrubado."
+      ],
+      "o_que_fazer": [
+        "Abra o app Meu Imóvel Rural, o MIR, e abra a notificação.",
+        "Veja no mapa as áreas marcadas como vegetação nativa.",
+        "Confira se elas batem com o que existe hoje no imóvel.",
+        "Corrija o desenho ou explique a diferença. Se houve derrubada, procure um técnico antes.",
+        "Envie e guarde o comprovante."
+      ],
+      "referencias": [
+        "Lei 12.651/2012 (Código Florestal) [VERIFICAR]"
+      ]
+    },
+    {
+      "id": "area_consolidada",
+      "nome": "Área rural consolidada",
+      "revisar": true,
+      "palavras_chave": [
+        "area consolidada",
+        "area rural consolidada",
+        "uso consolidado",
+        "consolidad",
+        "22 de julho de 2008",
+        "22/07/2008"
+      ],
+      "significa": [
+        "Área consolidada é a área que já era usada, com casa, roça ou pasto, antes de uma data marcada na lei. [VERIFICAR data: 22 de julho de 2008]",
+        "A notificação pode dizer que essa área foi marcada errada.",
+        "Isso muda o que você precisa recuperar."
+      ],
+      "o_que_fazer": [
+        "Abra o app Meu Imóvel Rural, o MIR, e abra a notificação.",
+        "Veja no mapa a área marcada como consolidada.",
+        "Confira se ela já era usada antes da data da lei.",
+        "Corrija o desenho ou explique, e junte foto ou documento se tiver.",
+        "Envie e guarde o comprovante."
+      ],
+      "referencias": [
+        "Lei 12.651/2012 (Código Florestal) [VERIFICAR]"
+      ]
+    },
+    {
+      "id": "limite_perimetro",
+      "nome": "Limite ou perímetro do imóvel",
+      "revisar": true,
+      "palavras_chave": [
+        "limite",
+        "perimetro",
+        "divisa",
+        "poligono",
+        "geometria",
+        "desenho do imovel",
+        "coordenada",
+        "area declarada",
+        "tamanho do imovel",
+        "retificacao automatica"
+      ],
+      "significa": [
+        "O desenho do contorno do seu imóvel no mapa parece errado.",
+        "Pode estar maior, menor ou fora do lugar.",
+        "O sistema pode ter proposto um desenho novo para você conferir."
+      ],
+      "o_que_fazer": [
+        "Abra o app Meu Imóvel Rural, o MIR, e entre com a sua conta gov.br.",
+        "Abra a notificação e compare o desenho com a sua terra de verdade.",
+        "Se o sistema propôs um desenho novo, você pode concordar ou contestar.",
+        "Se for corrigir, use pontos que você conhece, como cercas, estradas e rios.",
+        "Envie e guarde o comprovante."
+      ],
+      "referencias": [
+        "Lei 12.651/2012 (Código Florestal) [VERIFICAR]"
+      ]
+    },
+    {
+      "id": "documentacao",
+      "nome": "Documento de posse ou de propriedade",
+      "revisar": true,
+      "palavras_chave": [
+        "documento",
+        "documentacao",
+        "comprovante de posse",
+        "comprovacao de posse",
+        "comprovar a posse",
+        "posse",
+        "escritura",
+        "matricula",
+        "titulo de propriedade",
+        "titulo da terra",
+        "dominialidade",
+        "ccir",
+        "contrato de compra"
+      ],
+      "significa": [
+        "O órgão ambiental pede um documento que mostre que você é dono ou que tem a posse da terra.",
+        "Pode ser escritura, matrícula, contrato ou declaração de posse.",
+        "Sem esse documento, a análise do cadastro pode parar."
+      ],
+      "o_que_fazer": [
+        "Separe os documentos da terra que você tem. Pode ser foto legível.",
+        "Abra o app Meu Imóvel Rural, o MIR, ou o site do Sicar, e abra a notificação.",
+        "Envie os documentos pedidos no campo indicado.",
+        "Se não tiver documento, procure o sindicato ou a extensão rural para saber o que serve.",
+        "Guarde o comprovante do envio."
+      ],
+      "referencias": [
+        "Lei 12.651/2012 (Código Florestal) [VERIFICAR]",
+        "Lista de documentos aceitos pelo órgão estadual [VERIFICAR]"
+      ]
+    }
+  ],
+  "nota_ordem": "A ordem dos tipos é a prioridade de explicação: os casos mais graves vêm primeiro."
+}

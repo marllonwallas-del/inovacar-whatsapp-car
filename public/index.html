@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Assistente CAR (protótipo)</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a class="pular" href="#mensagem">Pular para o campo de mensagem</a>
+  <header>
+    <h1>Assistente CAR</h1>
+    <p>Protótipo de teste. Ajuda a entender o Cadastro Ambiental Rural. Não substitui o app oficial Meu Imóvel Rural.</p>
+  </header>
+  <main>
+    <h2 id="titulo-conversa">Conversa</h2>
+    <ol id="conversa" class="conversa" role="log" aria-live="polite" aria-relevant="additions" aria-labelledby="titulo-conversa"></ol>
+
+    <form id="formulario" class="formulario" novalidate>
+      <label for="mensagem">Sua mensagem</label>
+      <p id="dica" class="dica">Digite um número do menu, o código do CAR ou cole o texto da notificação. Não digite CPF, nome nem telefone.</p>
+      <textarea id="mensagem" name="mensagem" rows="3" aria-describedby="dica" autocomplete="off" required></textarea>
+      <div class="botoes">
+        <button type="submit">Enviar</button>
+      </div>
+    </form>
+
+    <section aria-labelledby="titulo-atalhos">
+      <h2 id="titulo-atalhos">Atalhos do menu</h2>
+      <ul class="atalhos">
+        <li><button type="button" data-texto="1">1. Ver a situação do meu CAR</button></li>
+        <li><button type="button" data-texto="2">2. Entender minha notificação</button></li>
+        <li><button type="button" data-texto="3">3. Por que manter o CAR em dia</button></li>
+        <li><button type="button" data-texto="4">4. Falar com uma pessoa</button></li>
+        <li><button type="button" data-texto="menu">Voltar ao menu</button></li>
+      </ul>
+    </section>
+
+    <section id="area-tecnico" aria-labelledby="titulo-tecnico" hidden>
+      <h2 id="titulo-tecnico">Visão do técnico: resumo do pedido</h2>
+      <p>É isso que a pessoa da equipe recebe. Não tem dado pessoal.</p>
+      <pre id="resumo-tecnico" tabindex="0"></pre>
+    </section>
+  </main>
+  <footer>
+    <p>Dados: base pública do SICAR (Serviço Florestal Brasileiro, MGI). Código aberto, licença Apache 2.0.</p>
+  </footer>
+  <script src="/app.js"></script>
+</body>
+</html>

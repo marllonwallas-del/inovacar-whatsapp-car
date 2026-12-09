@@ -1,0 +1,10 @@
+{
+  "versao": "0.1.0",
+  "revisar": true,
+  "aviso_revisao": "Regras específicas de crédito e do PRA mudam. Conferir antes de uso real.",
+  "mensagens": [
+    "Manter o CAR em dia ajuda no crédito rural. Os bancos costumam pedir o CAR para liberar o Pronaf e outras linhas. [VERIFICAR regra atual do crédito rural]",
+    "Com o CAR em dia, você pode entrar no PRA, o Programa de Regularização Ambiental. Ele dá um caminho, com prazo, para acertar o que falta no imóvel. [VERIFICAR regras do PRA no seu estado]",
+    "O CAR também mostra no mapa onde fica a sua terra. Isso ajuda a evitar briga de limite e dá mais tranquilidade. Mas o CAR não é documento de propriedade. A base é a Lei 12.651/2012, o Código Florestal."
+  ]
+}

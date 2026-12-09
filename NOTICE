@@ -1,0 +1,24 @@
+Assistente CAR (protótipo)
+Copyright 2026 Os autores do Assistente CAR
+
+Este produto é licenciado sob a Apache License, Version 2.0 (arquivo LICENSE).
+
+Dados de terceiros
+------------------
+O arquivo data/petrolina_car.min.json.gz e a fixture test/fixtures/mini_car.json são
+derivados da base pública do Sistema Nacional de Cadastro Ambiental Rural (SICAR),
+mantida pelo Serviço Florestal Brasileiro (SFB), vinculado ao Ministério da Gestão e da
+Inovação em Serviços Públicos (MGI). Fonte: GeoServer WFS do SICAR
+(https://geoserver.car.gov.br/geoserver/sicar/wfs), camada sicar:sicar_imoveis_pe,
+recorte do município de Petrolina (PE), baixado em 08/12/2026.
+
+O derivado guarda só atributos públicos do imóvel (código, situação, condição, área,
+módulos fiscais, tipo, município, UF, data de criação) e um centróide aproximado.
+Não contém geometria completa nem dados pessoais (nome, CPF ou CNPJ).
+
+Os dados são de responsabilidade do SFB/MGI e não são cobertos pela licença Apache-2.0
+deste código. A licença e os termos de uso da base pública devem ser conferidos na fonte
+[VERIFICAR]. Atribuição: Serviço Florestal Brasileiro (SFB) / MGI, SICAR.
+
+Os conteúdos em content/*.json são orientações gerais de protótipo, marcadas para revisão
+jurídica e técnica ("revisar": true e [VERIFICAR]). Não são parecer jurídico.

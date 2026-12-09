@@ -1,0 +1,84 @@
+{
+ "meta": {
+  "fonte": "Base pública do SICAR (GeoServer WFS, camada sicar:sicar_imoveis_pe), SFB/MGI",
+  "recorte": "Petrolina (PE), cod_municipio_ibge 2611101",
+  "data_base": "2026-12-08",
+  "gerado_em": "fixture",
+  "total": 5,
+  "campos": [
+   "status_imovel",
+   "condicao",
+   "area",
+   "m_fiscal",
+   "tipo_imovel",
+   "municipio",
+   "uf",
+   "dat_criacao",
+   "lon",
+   "lat"
+  ],
+  "observacao": "Fixture de teste: 4 registros reais do recorte + 1 sintético (SU)."
+ },
+ "imoveis": {
+  "PE-2611101-0007F5B68CA341BF9B437615BAC1DC9C": [
+   "AT",
+   "Aguardando análise",
+   89.6968,
+   1.6309,
+   "IRU",
+   "Petrolina",
+   "PE",
+   "2019-08-21",
+   -40.3342,
+   -9.03772
+  ],
+  "PE-2611101-37913CA7D7514C8CABD9A032E9F42ED1": [
+   "PE",
+   "Aguardando análise",
+   22.1353,
+   0.4025,
+   "IRU",
+   "Petrolina",
+   "PE",
+   "2023-09-22",
+   -40.41865,
+   -9.33644
+  ],
+  "PE-2611101-0AF67989C0254DC8B49A263773CBCA40": [
+   "CA",
+   "Cancelado por decisão administrativa",
+   37.6077,
+   0.6838,
+   "IRU",
+   "Petrolina",
+   "PE",
+   "2026-05-14",
+   -40.55789,
+   -8.82552
+  ],
+  "PE-2611101-03F43B55FBE64453A6F2F740902D02CB": [
+   "AT",
+   "Aguardando análise",
+   803.5238,
+   14.6095,
+   "IRU",
+   "Petrolina",
+   "PE",
+   "2016-05-06",
+   -40.66205,
+   -9.42548
+  ],
+  "PE-2611101-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA": [
+   "SU",
+   "Suspenso por decisão judicial",
+   3.5,
+   0.07,
+   "IRU",
+   "Petrolina",
+   "PE",
+   "2020-01-01",
+   null,
+   null
+  ]
+ }
+}

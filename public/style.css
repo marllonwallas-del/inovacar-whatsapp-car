@@ -1,0 +1,44 @@
+/* Contraste AA (texto >= 4.5:1), foco visível, alvos de toque >= 44px, respeita preferências do sistema. */
+:root {
+  --fundo: #ffffff;
+  --texto: #1b1b1b;
+  --suave: #4a4a4a;
+  --marca: #14532d;      /* verde escuro: 9.9:1 sobre branco */
+  --bolha-bot: #eef5ef;
+  --bolha-voce: #e8eef9;
+  --borda: #5c5c5c;
+  --foco: #b45309;
+}
+* { box-sizing: border-box; }
+html { font-size: 112.5%; }
+body {
+  margin: 0 auto; max-width: 46rem; padding: 1rem;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5; color: var(--texto); background: var(--fundo);
+}
+h1 { color: var(--marca); margin: .5rem 0; }
+h2 { font-size: 1.15rem; margin: 1.25rem 0 .5rem; }
+.pular { position: absolute; left: -9999px; }
+.pular:focus { left: 1rem; top: 1rem; background: #fff; padding: .5rem; z-index: 10; }
+:focus-visible { outline: 3px solid var(--foco); outline-offset: 3px; }
+.conversa { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: .6rem; }
+.conversa li { padding: .7rem .9rem; border-radius: .6rem; white-space: pre-wrap; border: 1px solid var(--borda); }
+.conversa li.bot { background: var(--bolha-bot); }
+.conversa li.voce { background: var(--bolha-voce); align-self: flex-end; max-width: 90%; }
+.quem { font-weight: 700; display: block; }
+.formulario { margin-top: 1rem; display: flex; flex-direction: column; gap: .4rem; }
+label { font-weight: 700; }
+.dica { color: var(--suave); margin: 0; }
+textarea {
+  font: inherit; padding: .6rem; border: 2px solid var(--borda); border-radius: .4rem; width: 100%;
+}
+button {
+  font: inherit; min-height: 44px; min-width: 44px; padding: .5rem 1rem; cursor: pointer;
+  border: 2px solid var(--marca); border-radius: .4rem; background: var(--marca); color: #fff;
+}
+.atalhos button { background: #fff; color: var(--marca); width: 100%; text-align: left; }
+.atalhos { list-style: none; padding: 0; display: grid; gap: .4rem; }
+pre { white-space: pre-wrap; background: #f4f4f4; padding: .8rem; border: 1px solid var(--borda); }
+footer { margin-top: 2rem; color: var(--suave); font-size: .9rem; }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }
+@media (forced-colors: active) { .conversa li, button { border: 1px solid CanvasText; } }
