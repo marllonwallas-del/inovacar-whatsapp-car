@@ -4,7 +4,7 @@ import { randomBytes } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { M } from './messages.js';
 import { mascararPII, pseudonimo } from './privacy.js';
-import { extrairCodigo, validarCodigo } from './carCode.js';
+import { extrairCodigo, validarCodigo, CODIGO_CAR_RE_GLOBAL } from './carCode.js';
 import { explicarImovel, ehPequeno } from './explain.js';
 import { carregarPendencias, criarClassificador, explicarPendencia } from './classifier.js';
 import { normalizar } from './text.js';
@@ -232,6 +232,7 @@ export function criarAssistente({
     const codigo = extrairCodigo(seguro);
     const numero = /^([1-4])[.)]?$/.exec(n)?.[1];
     const global = GLOBAIS.find(([, re]) => re.test(n))?.[0];
+    const estadoNotificacao = s.estado === 'AGUARDA_NOTIFICACAO' || s.estado === 'AGUARDA_NOTIFICACAO_MAIS';
 
     if (!n || SAUDACAO.test(n)) {
       if (s.estado === 'COM_PESSOA') out.push(M.handoffAguardando);
@@ -253,7 +254,7 @@ export function criarAssistente({
     } else if (numero) {
       log(s, 'opcao', { intencao: OPCOES[numero] });
       handoff = await executar(s, OPCOES[numero], out, canal);
-    } else if (codigo && s.estado !== 'AGUARDA_NOTIFICACAO') {
+    } else if (codigo && (!estadoNotificacao || apenasCodigo(seguro, codigo))) {
       await consultar(s, codigo, out);
     } else if (s.estado === 'AGUARDA_CODIGO') {
       await consultar(s, seguro, out);
@@ -281,6 +282,14 @@ export function criarAssistente({
       }
     }
     return { respostas: out, handoff, sessao: sid };
+  }
+
+  // Mensagem que é (quase) só o código do CAR: o produtor quer consultar, mesmo dentro de "Entender minha notificação".
+  // Notificação longa que cita o código continua sendo tratada como notificação.
+  function apenasCodigo(texto, codigo) {
+    const semCodigo = String(texto).replace(CODIGO_CAR_RE_GLOBAL, ' ');
+    const resto = normalizar(semCodigo).replace(/\b(o|meu|codigo|do|da|car|e|imovel|aqui|esse|este|numero)\b/g, ' ');
+    return resto.replace(/[^a-z0-9]+/g, '').length <= 5;
   }
 
   return { responder, sessoes, logger, handoffs };
