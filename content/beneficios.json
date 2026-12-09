@@ -3,8 +3,8 @@
   "revisar": true,
   "aviso_revisao": "Regras específicas de crédito e do PRA mudam. Conferir antes de uso real.",
   "mensagens": [
-    "Manter o CAR em dia ajuda no crédito rural. Os bancos costumam pedir o CAR para liberar o Pronaf e outras linhas. [VERIFICAR regra atual do crédito rural]",
-    "Com o CAR em dia, você pode entrar no PRA, o Programa de Regularização Ambiental. Ele dá um caminho, com prazo, para acertar o que falta no imóvel. [VERIFICAR regras do PRA no seu estado]",
-    "O CAR também mostra no mapa onde fica a sua terra. Isso ajuda a evitar briga de limite e dá mais tranquilidade. Mas o CAR não é documento de propriedade. A base é a Lei 12.651/2012, o Código Florestal."
+    "Para liberar crédito rural, como o Pronaf, o imóvel precisa estar inscrito no CAR, e a inscrição não pode estar cancelada nem suspensa. Existem algumas exceções. A regra está no Manual de Crédito Rural, do Banco Central.",
+    "Se o seu imóvel está inscrito no CAR, você pode pedir para entrar no PRA, o Programa de Regularização Ambiental. Em Pernambuco, a adesão é voluntária e é pedida ao órgão ambiental do estado. O pedido leva o recibo do CAR e documentos. Depois de aprovado, você assina um termo de compromisso para acertar o que falta.",
+    "O CAR também mostra no mapa onde fica a sua terra. Isso ajuda a evitar briga de limite e dá mais tranquilidade. Mas o CAR não é documento de propriedade nem de posse: a inscrição é uma declaração do próprio produtor. A base é a Lei 12.651/2012, o Código Florestal, e o Decreto 7.830/2012."
   ]
 }

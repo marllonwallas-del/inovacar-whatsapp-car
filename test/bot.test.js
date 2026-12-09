@@ -92,7 +92,10 @@ test('por que manter o CAR em dia', async () => {
   assert.match(t, /Pronaf/);
   assert.match(t, /PRA/);
   assert.match(t, /terra/);
-  assert.match(t, /\[VERIFICAR/);
+  // [VERIFICAR] de Pronaf/PRA/propriedade resolvidos em 09/12/2026 (docs/verificacoes-fontes-oficiais.md)
+  assert.doesNotMatch(t, /\[VERIFICAR/);
+  assert.match(t, /não pode estar cancelada nem suspensa/);
+  assert.match(t, /não é documento de propriedade/);
 });
 
 test('falar com uma pessoa gera resumo sem dados pessoais', async () => {

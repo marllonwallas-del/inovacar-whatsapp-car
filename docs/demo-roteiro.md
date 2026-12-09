@@ -1,5 +1,7 @@
 # Roteiro de demonstração (vídeo de até 3 minutos)
 
+Atualizado em 09/12/2026: os passos da notificação usam o Portal do CAR (gov.br/car) e a Caixa Postal gov.br, e os textos de benefícios seguem docs/verificacoes-fontes-oficiais.md do InovaCAR.
+
 Código usado: `PE-2611101-0007F5B68CA341BF9B437615BAC1DC9C`, um imóvel real do recorte público de Petrolina (PE),
 base do SICAR de 08/12/2026. O código do CAR é público e não traz nome nem CPF.
 O texto da notificação abaixo é **fictício**: a base pública não traz o conteúdo das notificações.
@@ -9,7 +11,7 @@ Como reproduzir: `npm start` e abra http://127.0.0.1:3000 (ou `npm run chat`) e 
 ## Pontos para mostrar no vídeo
 1. Aviso de privacidade logo na primeira mensagem.
 2. Consulta pelo código: situação, área, módulos fiscais, pequeno imóvel e a linha "Fonte: base pública do SICAR, data ...".
-3. Notificação colada: um assunto por mensagem, com o que significa, o passo a passo no MIR e quem ajuda de graça.
+3. Notificação colada: um assunto por mensagem, com o que significa, o passo a passo no Portal do CAR ou na Caixa Postal gov.br e quem ajuda de graça.
 4. CPF digitado por engano: o número é apagado e o produtor é avisado.
 5. Falar com uma pessoa: o resumo para o técnico, sem dado pessoal.
 6. Simulador só com teclado (Tab, Enter) e com leitor de tela (a conversa é anunciada por aria-live).
@@ -72,7 +74,7 @@ Como reproduzir: `npm start` e abra http://127.0.0.1:3000 (ou `npm run chat`) e 
 > O que significa: O desenho do seu imóvel no CAR ocupa a mesma área de outro imóvel. Pode ser um erro no seu desenho ou no do vizinho. Isso não quer dizer que você perdeu a terra.
 > 
 > O que fazer:
-> Passo 1: Abra o app Meu Imóvel Rural, o MIR, e entre com a sua conta gov.br.
+> Passo 1: Entre no Portal do CAR (gov.br/car) ou veja a Caixa Postal gov.br, com a sua conta gov.br.
 > Passo 2: Escolha o seu imóvel e abra a notificação.
 > Passo 3: Veja no mapa onde fica a parte sobreposta.
 > Passo 4: Se o seu desenho estiver certo, responda e explique. Se estiver errado, corrija o limite.
@@ -88,7 +90,7 @@ Como reproduzir: `npm start` e abra http://127.0.0.1:3000 (ou `npm run chat`) e 
 > O que significa: APP é uma área que a lei manda proteger, como a beira de rio, a nascente e o topo de morro. A notificação pode dizer que falta marcar a APP no mapa, ou que ela está marcada errada. Para o pequeno imóvel, a lei pode pedir uma faixa menor de proteção. [VERIFICAR regra aplicável]
 > 
 > O que fazer:
-> Passo 1: Abra o app Meu Imóvel Rural, o MIR, e entre com a sua conta gov.br.
+> Passo 1: Entre no Portal do CAR (gov.br/car) ou veja a Caixa Postal gov.br, com a sua conta gov.br.
 > Passo 2: Abra a notificação e veja no mapa onde está a APP.
 > Passo 3: Confira se os rios, as nascentes e as lagoas estão no lugar certo.
 > Passo 4: Se o sistema propôs uma correção automática, você pode concordar ou contestar.
@@ -106,11 +108,11 @@ Como reproduzir: `npm start` e abra http://127.0.0.1:3000 (ou `npm run chat`) e 
 
 **Produtor:** 3
 
-> Manter o CAR em dia ajuda no crédito rural. Os bancos costumam pedir o CAR para liberar o Pronaf e outras linhas. [VERIFICAR regra atual do crédito rural]
+> Para liberar crédito rural, como o Pronaf, o imóvel precisa estar inscrito no CAR, e a inscrição não pode estar cancelada nem suspensa. Existem algumas exceções. A regra está no Manual de Crédito Rural, do Banco Central.
 
-> Com o CAR em dia, você pode entrar no PRA, o Programa de Regularização Ambiental. Ele dá um caminho, com prazo, para acertar o que falta no imóvel. [VERIFICAR regras do PRA no seu estado]
+> Se o seu imóvel está inscrito no CAR, você pode pedir para entrar no PRA, o Programa de Regularização Ambiental. Em Pernambuco, a adesão é voluntária e é pedida ao órgão ambiental do estado. O pedido leva o recibo do CAR e documentos. Depois de aprovado, você assina um termo de compromisso para acertar o que falta.
 
-> O CAR também mostra no mapa onde fica a sua terra. Isso ajuda a evitar briga de limite e dá mais tranquilidade. Mas o CAR não é documento de propriedade. A base é a Lei 12.651/2012, o Código Florestal.
+> O CAR também mostra no mapa onde fica a sua terra. Isso ajuda a evitar briga de limite e dá mais tranquilidade. Mas o CAR não é documento de propriedade nem de posse: a inscrição é uma declaração do próprio produtor. A base é a Lei 12.651/2012, o Código Florestal, e o Decreto 7.830/2012.
 
 > O que você quer fazer? Responda com o número.
 > 1. Ver a situação do meu CAR
