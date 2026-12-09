@@ -135,7 +135,7 @@ canal (web, WhatsApp, generic, CLI)
 
 - **Piloto num município sem notificados.** Petrolina tem 0 imóveis em "Analisado, aguardando atendimento a
   notificação" e Pernambuco tem 404 (coleta de 09/12/2026). Os notificados estão sobretudo em PA, CE, MG,
-  PI, SP e AL (`analise/indicador-base/README.md`). A sobreposição foi medida em um município com notificados, São Raimundo Nonato-PI: 86,6% dos 1.503 imóveis notificados têm sobreposição com outro imóvel, contra 39,0% dos demais (`analise/notificados/`).
+  PI, SP e AL (`analise/indicador-base/README.md`). A sobreposição foi medida em um município com notificados, São Raimundo Nonato-PI: 86,6% dos 1.503 imóveis notificados têm sobreposição com outro imóvel, contra 39,0% dos demais (`analise/notificados/`). Repetido nos 29 municípios de PE com notificados, a associação não se repete: 48,9% dos 403 notificados têm sobreposição, contra 58,8% dos demais (`analise/notificados/replicacao/`).
 - **A base pública não traz o conteúdo das notificações.** Para explicar a notificação, o assistente depende
   do texto que o produtor cola; o classificador é por palavras-chave e pode errar.
 - **A carta não tem mapa do trecho** ainda: a base local do assistente guarda só um centróide, não a geometria.

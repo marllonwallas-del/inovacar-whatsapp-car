@@ -1,0 +1,281 @@
+{
+ "descricao": "Notificados = condicao \"Analisado, aguardando atendimento a notificação\"; demais = outras condições. Mesma regra de sobreposição (0,1 ha e 1% do menor). Sobreposição calculada dentro de cada município.",
+ "municipios_com_notificados": 29,
+ "total": {
+  "not_n": 403,
+  "not_com": 197,
+  "dem_n": 79330,
+  "dem_com": 46648,
+  "pct_notificados": 48.88,
+  "pct_demais": 58.8
+ },
+ "direcao_por_municipio": {
+  "notificados_maior": 8,
+  "demais_maior": 21,
+  "igual": 0
+ },
+ "municipios": [
+  {
+   "ibge": "2603926",
+   "notificados_n": 118,
+   "notificados_com_sobreposicao": 59,
+   "demais_n": 895,
+   "demais_com_sobreposicao": 723,
+   "pct_notificados": 50.0,
+   "pct_demais": 80.78
+  },
+  {
+   "ibge": "2605707",
+   "notificados_n": 92,
+   "notificados_com_sobreposicao": 46,
+   "demais_n": 1737,
+   "demais_com_sobreposicao": 1115,
+   "pct_notificados": 50.0,
+   "pct_demais": 64.19
+  },
+  {
+   "ibge": "2601102",
+   "notificados_n": 61,
+   "notificados_com_sobreposicao": 54,
+   "demais_n": 15529,
+   "demais_com_sobreposicao": 8557,
+   "pct_notificados": 88.52,
+   "pct_demais": 55.1
+  },
+  {
+   "ibge": "2608057",
+   "notificados_n": 21,
+   "notificados_com_sobreposicao": 9,
+   "demais_n": 571,
+   "demais_com_sobreposicao": 211,
+   "pct_notificados": 42.86,
+   "pct_demais": 36.95
+  },
+  {
+   "ibge": "2615805",
+   "notificados_n": 18,
+   "notificados_com_sobreposicao": 0,
+   "demais_n": 4664,
+   "demais_com_sobreposicao": 2795,
+   "pct_notificados": 0.0,
+   "pct_demais": 59.93
+  },
+  {
+   "ibge": "2614808",
+   "notificados_n": 17,
+   "notificados_com_sobreposicao": 1,
+   "demais_n": 2066,
+   "demais_com_sobreposicao": 1235,
+   "pct_notificados": 5.88,
+   "pct_demais": 59.78
+  },
+  {
+   "ibge": "2603603",
+   "notificados_n": 14,
+   "notificados_com_sobreposicao": 1,
+   "demais_n": 139,
+   "demais_com_sobreposicao": 50,
+   "pct_notificados": 7.14,
+   "pct_demais": 35.97
+  },
+  {
+   "ibge": "2605202",
+   "notificados_n": 14,
+   "notificados_com_sobreposicao": 9,
+   "demais_n": 761,
+   "demais_com_sobreposicao": 614,
+   "pct_notificados": 64.29,
+   "pct_demais": 80.68
+  },
+  {
+   "ibge": "2607000",
+   "notificados_n": 8,
+   "notificados_com_sobreposicao": 6,
+   "demais_n": 2350,
+   "demais_com_sobreposicao": 1253,
+   "pct_notificados": 75.0,
+   "pct_demais": 53.32
+  },
+  {
+   "ibge": "2607505",
+   "notificados_n": 7,
+   "notificados_com_sobreposicao": 3,
+   "demais_n": 6387,
+   "demais_com_sobreposicao": 4779,
+   "pct_notificados": 42.86,
+   "pct_demais": 74.82
+  },
+  {
+   "ibge": "2610905",
+   "notificados_n": 5,
+   "notificados_com_sobreposicao": 2,
+   "demais_n": 2839,
+   "demais_com_sobreposicao": 1143,
+   "pct_notificados": 40.0,
+   "pct_demais": 40.26
+  },
+  {
+   "ibge": "2600500",
+   "notificados_n": 4,
+   "notificados_com_sobreposicao": 0,
+   "demais_n": 4525,
+   "demais_com_sobreposicao": 2301,
+   "pct_notificados": 0.0,
+   "pct_demais": 50.85
+  },
+  {
+   "ibge": "2606606",
+   "notificados_n": 3,
+   "notificados_com_sobreposicao": 0,
+   "demais_n": 3318,
+   "demais_com_sobreposicao": 2673,
+   "pct_notificados": 0.0,
+   "pct_demais": 80.56
+  },
+  {
+   "ibge": "2610608",
+   "notificados_n": 3,
+   "notificados_com_sobreposicao": 2,
+   "demais_n": 1351,
+   "demais_com_sobreposicao": 508,
+   "pct_notificados": 66.67,
+   "pct_demais": 37.6
+  },
+  {
+   "ibge": "2600906",
+   "notificados_n": 2,
+   "notificados_com_sobreposicao": 2,
+   "demais_n": 1413,
+   "demais_com_sobreposicao": 1198,
+   "pct_notificados": 100.0,
+   "pct_demais": 84.78
+  },
+  {
+   "ibge": "2609006",
+   "notificados_n": 2,
+   "notificados_com_sobreposicao": 1,
+   "demais_n": 442,
+   "demais_com_sobreposicao": 147,
+   "pct_notificados": 50.0,
+   "pct_demais": 33.26
+  },
+  {
+   "ibge": "2609402",
+   "notificados_n": 2,
+   "notificados_com_sobreposicao": 1,
+   "demais_n": 301,
+   "demais_com_sobreposicao": 105,
+   "pct_notificados": 50.0,
+   "pct_demais": 34.88
+  },
+  {
+   "ibge": "2604809",
+   "notificados_n": 1,
+   "notificados_com_sobreposicao": 0,
+   "demais_n": 751,
+   "demais_com_sobreposicao": 693,
+   "pct_notificados": 0.0,
+   "pct_demais": 92.28
+  },
+  {
+   "ibge": "2605152",
+   "notificados_n": 1,
+   "notificados_com_sobreposicao": 1,
+   "demais_n": 5910,
+   "demais_com_sobreposicao": 3013,
+   "pct_notificados": 100.0,
+   "pct_demais": 50.98
+  },
+  {
+   "ibge": "2606507",
+   "notificados_n": 1,
+   "notificados_com_sobreposicao": 0,
+   "demais_n": 2498,
+   "demais_com_sobreposicao": 1446,
+   "pct_notificados": 0.0,
+   "pct_demais": 57.89
+  },
+  {
+   "ibge": "2607307",
+   "notificados_n": 1,
+   "notificados_com_sobreposicao": 0,
+   "demais_n": 4831,
+   "demais_com_sobreposicao": 2524,
+   "pct_notificados": 0.0,
+   "pct_demais": 52.25
+  },
+  {
+   "ibge": "2607653",
+   "notificados_n": 1,
+   "notificados_com_sobreposicao": 0,
+   "demais_n": 1587,
+   "demais_com_sobreposicao": 1318,
+   "pct_notificados": 0.0,
+   "pct_demais": 83.05
+  },
+  {
+   "ibge": "2608750",
+   "notificados_n": 1,
+   "notificados_com_sobreposicao": 0,
+   "demais_n": 1775,
+   "demais_com_sobreposicao": 1082,
+   "pct_notificados": 0.0,
+   "pct_demais": 60.96
+  },
+  {
+   "ibge": "2609105",
+   "notificados_n": 1,
+   "notificados_com_sobreposicao": 0,
+   "demais_n": 1482,
+   "demais_com_sobreposicao": 1286,
+   "pct_notificados": 0.0,
+   "pct_demais": 86.77
+  },
+  {
+   "ibge": "2611002",
+   "notificados_n": 1,
+   "notificados_com_sobreposicao": 0,
+   "demais_n": 1712,
+   "demais_com_sobreposicao": 1523,
+   "pct_notificados": 0.0,
+   "pct_demais": 88.96
+  },
+  {
+   "ibge": "2611200",
+   "notificados_n": 1,
+   "notificados_com_sobreposicao": 0,
+   "demais_n": 1696,
+   "demais_com_sobreposicao": 328,
+   "pct_notificados": 0.0,
+   "pct_demais": 19.34
+  },
+  {
+   "ibge": "2612208",
+   "notificados_n": 1,
+   "notificados_com_sobreposicao": 0,
+   "demais_n": 2394,
+   "demais_com_sobreposicao": 1148,
+   "pct_notificados": 0.0,
+   "pct_demais": 47.95
+  },
+  {
+   "ibge": "2613206",
+   "notificados_n": 1,
+   "notificados_com_sobreposicao": 0,
+   "demais_n": 3767,
+   "demais_com_sobreposicao": 1995,
+   "pct_notificados": 0.0,
+   "pct_demais": 52.96
+  },
+  {
+   "ibge": "2614303",
+   "notificados_n": 1,
+   "notificados_com_sobreposicao": 0,
+   "demais_n": 1639,
+   "demais_com_sobreposicao": 885,
+   "pct_notificados": 0.0,
+   "pct_demais": 54.0
+  }
+ ],
+ "tempo_s": 74.4
+}

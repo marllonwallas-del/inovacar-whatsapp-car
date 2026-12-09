@@ -1,0 +1,129 @@
+{
+  "municipio": "2614808",
+  "recorte": null,
+  "filtro": "tipo_imovel = IRU e status_imovel diferente de CA (igual a sobreposicao.py)",
+  "grupo_notificados": "condicao = \"Analisado, aguardando atendimento a notificação\"",
+  "sobreposicao_geral": {
+    "imoveis_analisados": 2083,
+    "geometrias_invalidas_reparadas": 0,
+    "projecao": "LAEA centrada em lon0=-38.0658 lat0=-9.0280 (area igual)",
+    "erro_relativo_max_area_vs_geodesica": 1.6970517192274672e-06,
+    "imoveis_checados_na_validacao": 2000,
+    "parametros": {
+      "min_ha": 0.1,
+      "min_frac_do_menor": 0.01,
+      "regra": "e",
+      "duplicado_frac_mutua": 0.95
+    },
+    "pares_com_sobreposicao": 1228,
+    "imoveis_com_sobreposicao": 1236,
+    "pct_imoveis_com_sobreposicao": 59.34,
+    "imoveis_ate_4_modulos_com_sobreposicao": 1198,
+    "area_total_sobreposta_ha": 13827.3,
+    "pares_quase_duplicados": 27
+  },
+  "notificados_x_demais": {
+    "notificados": {
+      "n": 17,
+      "com_sobreposicao": 1,
+      "ic95_pct_wilson": [
+        1.05,
+        26.98
+      ]
+    },
+    "demais": {
+      "n": 2066,
+      "com_sobreposicao": 1235,
+      "ic95_pct_wilson": [
+        57.65,
+        61.87
+      ]
+    },
+    "teste": {
+      "pct_grupo1": 5.88,
+      "pct_grupo2": 59.78,
+      "diferenca_pp": -53.89,
+      "ic95_diferenca_pp": [
+        -65.28,
+        -42.51
+      ],
+      "z": -4.505,
+      "p_valor_bicaudal": 6.63e-06,
+      "razao_pct": 0.098
+    }
+  },
+  "notificados_x_analisados_sem_notificacao": {
+    "notificados": {
+      "n": 17,
+      "com_sobreposicao": 1,
+      "ic95_pct_wilson": [
+        1.05,
+        26.98
+      ]
+    },
+    "demais": {
+      "n": 0,
+      "com_sobreposicao": 0,
+      "ic95_pct_wilson": [
+        null,
+        null
+      ]
+    }
+  },
+  "por_condicao": [
+    {
+      "condicao": "Aguardando análise",
+      "n": 2066,
+      "com_sobreposicao": 1235,
+      "pct": 59.78
+    },
+    {
+      "condicao": "Analisado, aguardando atendimento a notificação",
+      "n": 17,
+      "com_sobreposicao": 1,
+      "pct": 5.88
+    }
+  ],
+  "sensibilidade_limiares": [
+    {
+      "min_ha": 0.1,
+      "min_frac_do_menor": 0.01,
+      "imoveis_com_sobreposicao": 1236,
+      "pct_notificados": 5.88,
+      "pct_demais": 59.78,
+      "diferenca_pp": -53.89,
+      "ic95_diferenca_pp": [
+        -65.28,
+        -42.51
+      ]
+    },
+    {
+      "min_ha": 0.5,
+      "min_frac_do_menor": 0.05,
+      "imoveis_com_sobreposicao": 1026,
+      "pct_notificados": 5.88,
+      "pct_demais": 49.61,
+      "diferenca_pp": -43.73,
+      "ic95_diferenca_pp": [
+        -55.12,
+        -32.34
+      ]
+    },
+    {
+      "min_ha": 1.0,
+      "min_frac_do_menor": 0.1,
+      "imoveis_com_sobreposicao": 903,
+      "pct_notificados": 5.88,
+      "pct_demais": 43.66,
+      "diferenca_pp": -37.78,
+      "ic95_diferenca_pp": [
+        -49.16,
+        -26.39
+      ]
+    }
+  ],
+  "execucao": {
+    "tempo_s": 0.95,
+    "pico_memoria_rss_mb": 65.4
+  }
+}
