@@ -1,0 +1,18 @@
+{
+  "imoveis_analisados": 10841,
+  "geometrias_invalidas_reparadas": 6,
+  "projecao": "LAEA centrada em lon0=-40.5951 lat0=-8.9876 (area igual)",
+  "erro_relativo_max_area_vs_geodesica": 2.5516796104874786e-05,
+  "imoveis_checados_na_validacao": 2000,
+  "parametros": {
+    "min_ha": 0.1,
+    "min_frac_do_menor": 0.01,
+    "duplicado_frac_mutua": 0.95
+  },
+  "pares_com_sobreposicao": 3583,
+  "imoveis_com_sobreposicao": 4356,
+  "pct_imoveis_com_sobreposicao": 40.18,
+  "imoveis_ate_4_modulos_com_sobreposicao": 4272,
+  "area_total_sobreposta_ha": 21835.3,
+  "pares_quase_duplicados": 127
+}
