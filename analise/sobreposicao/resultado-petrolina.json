@@ -7,6 +7,7 @@
   "parametros": {
     "min_ha": 0.1,
     "min_frac_do_menor": 0.01,
+    "regra": "e",
     "duplicado_frac_mutua": 0.95
   },
   "pares_com_sobreposicao": 3583,

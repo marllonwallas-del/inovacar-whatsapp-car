@@ -1,7 +1,7 @@
 {
   "name": "assistente-car",
   "version": "0.1.0",
-  "description": "Protótipo do Assistente CAR: ajuda o pequeno produtor a entender e retificar o CAR, por WhatsApp e web, em linguagem simples.",
+  "description": "Retifica Junto (protótipo): conciliação de sobreposição entre vizinhos no CAR, catálogo aberto de pendências e assistente em linguagem simples (web e formato WhatsApp).",
   "license": "Apache-2.0",
   "private": true,
   "type": "module",

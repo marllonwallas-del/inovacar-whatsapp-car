@@ -12,6 +12,12 @@ Inovação em Serviços Públicos (MGI). Fonte: GeoServer WFS do SICAR
 (https://geoserver.car.gov.br/geoserver/sicar/wfs), camada sicar:sicar_imoveis_pe,
 recorte do município de Petrolina (PE), baixado em 08/12/2026.
 
+Também são derivados da base pública do SICAR:
+- analise/sobreposicao/pares-petrolina.csv e resultado-petrolina.json: pares de imóveis com trecho em
+  comum, calculados a partir das geometrias públicas do mesmo recorte (só códigos do CAR e números);
+- analise/indicador-base/contagens-2026-12-09-uf.csv: contagens agregadas por UF obtidas no mesmo
+  GeoServer WFS (resultType=hits) em 09/12/2026.
+
 O derivado guarda só atributos públicos do imóvel (código, situação, condição, área,
 módulos fiscais, tipo, município, UF, data de criação) e um centróide aproximado.
 Não contém geometria completa nem dados pessoais (nome, CPF ou CNPJ).

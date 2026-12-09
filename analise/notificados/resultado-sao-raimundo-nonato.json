@@ -1,0 +1,187 @@
+{
+  "municipio": "São Raimundo Nonato-PI (IBGE 2210607)",
+  "recorte": [
+    {
+      "arquivo": "car_pi_2210607.geojson.gz",
+      "uf": "PI",
+      "municipio_ibge": 2210607,
+      "fonte": {
+        "url": "https://geoserver.car.gov.br/geoserver/sicar/wfs",
+        "typeNames": "sicar:sicar_imoveis_pi",
+        "cql_filter": "cod_municipio_ibge=2210607",
+        "srsName": "EPSG:4326",
+        "metodo": "WFS 2.0 GetFeature paginado (count + startIndex, sortBy cod_imovel)"
+      },
+      "extraido_em": "2026-12-09T10:43:59+00:00",
+      "contagem": 3112,
+      "sha256": "82a6d58ca6cf3d95bf0e0cb6cf0aa083720902becde720a1c7853cbad2340370",
+      "bytes": 429207
+    }
+  ],
+  "filtro": "tipo_imovel = IRU e status_imovel diferente de CA (igual a sobreposicao.py)",
+  "grupo_notificados": "condicao = \"Analisado, aguardando atendimento a notificação\"",
+  "sobreposicao_geral": {
+    "imoveis_analisados": 3085,
+    "geometrias_invalidas_reparadas": 1,
+    "projecao": "LAEA centrada em lon0=-42.7476 lat0=-8.9873 (area igual)",
+    "erro_relativo_max_area_vs_geodesica": 1.966972864152145e-06,
+    "imoveis_checados_na_validacao": 2000,
+    "parametros": {
+      "min_ha": 0.1,
+      "min_frac_do_menor": 0.01,
+      "duplicado_frac_mutua": 0.95
+    },
+    "pares_com_sobreposicao": 2141,
+    "imoveis_com_sobreposicao": 1918,
+    "pct_imoveis_com_sobreposicao": 62.17,
+    "imoveis_ate_4_modulos_com_sobreposicao": 1866,
+    "area_total_sobreposta_ha": 48749.4,
+    "pares_quase_duplicados": 46
+  },
+  "notificados_x_demais": {
+    "notificados": {
+      "n": 1503,
+      "com_sobreposicao": 1301,
+      "ic95_pct_wilson": [
+        84.74,
+        88.19
+      ]
+    },
+    "demais": {
+      "n": 1582,
+      "com_sobreposicao": 617,
+      "ic95_pct_wilson": [
+        36.63,
+        41.43
+      ]
+    },
+    "teste": {
+      "pct_grupo1": 86.56,
+      "pct_grupo2": 39.0,
+      "diferenca_pp": 47.56,
+      "ic95_diferenca_pp": [
+        44.6,
+        50.52
+      ],
+      "z": 27.226,
+      "p_valor_bicaudal": 3.2e-163,
+      "razao_pct": 2.219
+    }
+  },
+  "notificados_x_analisados_sem_notificacao": {
+    "notificados": {
+      "n": 1503,
+      "com_sobreposicao": 1301,
+      "ic95_pct_wilson": [
+        84.74,
+        88.19
+      ]
+    },
+    "demais": {
+      "n": 641,
+      "com_sobreposicao": 270,
+      "ic95_pct_wilson": [
+        38.36,
+        45.98
+      ]
+    },
+    "teste": {
+      "pct_grupo1": 86.56,
+      "pct_grupo2": 42.12,
+      "diferenca_pp": 44.44,
+      "ic95_diferenca_pp": [
+        40.25,
+        48.63
+      ],
+      "z": 21.287,
+      "p_valor_bicaudal": 1.5e-100,
+      "razao_pct": 2.055
+    }
+  },
+  "por_condicao": [
+    {
+      "condicao": "Analisado, aguardando atendimento a notificação",
+      "n": 1503,
+      "com_sobreposicao": 1301,
+      "pct": 86.56
+    },
+    {
+      "condicao": "Aguardando análise",
+      "n": 731,
+      "com_sobreposicao": 261,
+      "pct": 35.7
+    },
+    {
+      "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",
+      "n": 453,
+      "com_sobreposicao": 206,
+      "pct": 45.47
+    },
+    {
+      "condicao": "Aguardando análise, após revisão ou atendimento da notificação",
+      "n": 192,
+      "com_sobreposicao": 72,
+      "pct": 37.5
+    },
+    {
+      "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+      "n": 180,
+      "com_sobreposicao": 61,
+      "pct": 33.89
+    },
+    {
+      "condicao": "Em análise",
+      "n": 18,
+      "com_sobreposicao": 14,
+      "pct": 77.78
+    },
+    {
+      "condicao": "Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",
+      "n": 8,
+      "com_sobreposicao": 3,
+      "pct": 37.5
+    }
+  ],
+  "sensibilidade_limiares": [
+    {
+      "min_ha": 0.1,
+      "min_frac_do_menor": 0.01,
+      "imoveis_com_sobreposicao": 1918,
+      "pct_notificados": 86.56,
+      "pct_demais": 39.0,
+      "diferenca_pp": 47.56,
+      "ic95_diferenca_pp": [
+        44.6,
+        50.52
+      ]
+    },
+    {
+      "min_ha": 0.5,
+      "min_frac_do_menor": 0.05,
+      "imoveis_com_sobreposicao": 1615,
+      "pct_notificados": 78.31,
+      "pct_demais": 27.69,
+      "diferenca_pp": 50.62,
+      "ic95_diferenca_pp": [
+        47.59,
+        53.66
+      ]
+    },
+    {
+      "min_ha": 1.0,
+      "min_frac_do_menor": 0.1,
+      "imoveis_com_sobreposicao": 1435,
+      "pct_notificados": 71.79,
+      "pct_demais": 22.5,
+      "diferenca_pp": 49.29,
+      "ic95_diferenca_pp": [
+        46.22,
+        52.35
+      ]
+    }
+  ],
+  "execucao": {
+    "tempo_s": 1.2,
+    "pico_memoria_rss_mb": 69.2
+  }
+}

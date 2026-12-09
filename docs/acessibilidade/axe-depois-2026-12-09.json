@@ -1,0 +1,170 @@
+{
+  "url": "http://127.0.0.1:3100/",
+  "data": "2026-12-09T10:56:21.072Z",
+  "axe_core": "4.14.1",
+  "chromium": "131.0.6778.33",
+  "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa",
+    "best-practice"
+  ],
+  "estados": {
+    "inicial": {
+      "violacoes": [],
+      "aprovadas": 42,
+      "incompletas": []
+    },
+    "apos_consulta": {
+      "violacoes": [],
+      "aprovadas": 42,
+      "incompletas": []
+    },
+    "com_resumo_tecnico": {
+      "violacoes": [],
+      "aprovadas": 42,
+      "incompletas": []
+    },
+    "alto_contraste": {
+      "violacoes": [],
+      "aprovadas": 42,
+      "incompletas": []
+    },
+    "estreito_320": {
+      "violacoes": [],
+      "aprovadas": 42,
+      "incompletas": []
+    }
+  },
+  "ordem_tab": [
+    {
+      "el": "a",
+      "nome": "Ir para a conversa 1",
+      "contorno": "3px solid",
+      "visivel": true,
+      "largura": 178,
+      "altura": 44
+    },
+    {
+      "el": "a",
+      "nome": "Ir para o menu 2",
+      "contorno": "3px solid",
+      "visivel": true,
+      "largura": 154,
+      "altura": 44
+    },
+    {
+      "el": "a",
+      "nome": "Ir para o campo de mensagem 3",
+      "contorno": "3px solid",
+      "visivel": true,
+      "largura": 274,
+      "altura": 44
+    },
+    {
+      "el": "a",
+      "nome": "Ir para o rodapé 4",
+      "contorno": "3px solid",
+      "visivel": true,
+      "largura": 164,
+      "altura": 44
+    },
+    {
+      "el": "button#alto-contraste",
+      "nome": "Alto contraste",
+      "contorno": "3px solid",
+      "visivel": true,
+      "largura": 124,
+      "altura": 44
+    },
+    {
+      "el": "a",
+      "nome": "Acessibilidade",
+      "contorno": "3px solid",
+      "visivel": true,
+      "largura": 122,
+      "altura": 44
+    },
+    {
+      "el": "textarea#mensagem",
+      "nome": "mensagem",
+      "contorno": "3px solid",
+      "visivel": true,
+      "largura": 792,
+      "altura": 107
+    },
+    {
+      "el": "button#enviar",
+      "nome": "Enviar",
+      "contorno": "3px solid",
+      "visivel": true,
+      "largura": 92,
+      "altura": 49
+    },
+    {
+      "el": "button",
+      "nome": "1. Ver a situação do meu CAR",
+      "contorno": "3px solid",
+      "visivel": true,
+      "largura": 792,
+      "altura": 49
+    },
+    {
+      "el": "button",
+      "nome": "2. Entender minha notificação",
+      "contorno": "3px solid",
+      "visivel": true,
+      "largura": 792,
+      "altura": 49
+    },
+    {
+      "el": "button",
+      "nome": "3. Por que manter o CAR em dia",
+      "contorno": "3px solid",
+      "visivel": true,
+      "largura": 792,
+      "altura": 49
+    },
+    {
+      "el": "button",
+      "nome": "4. Falar com uma pessoa",
+      "contorno": "3px solid",
+      "visivel": true,
+      "largura": 792,
+      "altura": 49
+    },
+    {
+      "el": "button",
+      "nome": "Voltar ao menu",
+      "contorno": "3px solid",
+      "visivel": true,
+      "largura": 792,
+      "altura": 49
+    }
+  ],
+  "erro_campo_vazio": {
+    "aria_invalid": "true",
+    "mensagem": "Escreva uma mensagem antes de enviar."
+  },
+  "alvos_menores_que_24px": [],
+  "espacamento_texto": {
+    "cortados": 0,
+    "rolagem_horizontal": false
+  },
+  "reflow_320": {
+    "largura_documento": 320,
+    "largura_janela": 320,
+    "rolagem_horizontal": false
+  },
+  "zoom_texto_200": {
+    "rolagem_horizontal": false
+  },
+  "resumo": {
+    "violacoes_axe_somadas_nos_estados": 0,
+    "sem_contorno_de_foco": 0,
+    "alvos_pequenos": 0,
+    "reflow_320_ok": true
+  }
+}

@@ -1,0 +1,4 @@
+# Dependências das análises em Python (versões usadas nos testes de 09/12/2026).
+shapely==2.2.0
+pyproj==3.8.0
+pytest==9.2.0

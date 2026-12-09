@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carta de vizinhança: Retifica Junto (protótipo)</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <nav class="barra" aria-label="Acessibilidade">
+    <ul>
+      <li><a href="#conteudo" accesskey="1">Ir para a carta <span class="tecla">1</span></a></li>
+      <li><a href="/" accesskey="2">Voltar para a conversa <span class="tecla">2</span></a></li>
+      <li><a href="#codigo" accesskey="3">Ir para o campo do código <span class="tecla">3</span></a></li>
+      <li><a href="/acessibilidade.html">Acessibilidade</a></li>
+    </ul>
+  </nav>
+  <main id="conteudo" tabindex="-1">
+    <h1>Carta de vizinhança</h1>
+    <p>Protótipo de teste. Esta carta usa só a base pública do SICAR. Ela não tem nome nem CPF de ninguém e não é enviada ao governo.</p>
+
+    <form id="form-codigo" class="formulario" action="/carta.html" method="get">
+      <label for="codigo">Código do CAR do seu imóvel</label>
+      <p id="dica-codigo" class="dica">Está no recibo do CAR. Exemplo: PE-2611101- e um grupo de 32 letras e números.</p>
+      <p id="erro-codigo" class="erro" role="alert"></p>
+      <input id="codigo" name="codigo" type="text" autocomplete="off" spellcheck="false" aria-describedby="dica-codigo erro-codigo" required>
+      <div class="botoes"><button type="submit">Montar a carta</button></div>
+    </form>
+
+    <section id="carta" aria-labelledby="titulo-carta" hidden>
+      <h2 id="titulo-carta">Imóvel <span id="carta-codigo"></span></h2>
+      <p id="carta-resumo"></p>
+      <table id="carta-tabela" hidden>
+        <caption>Vizinhos com trecho em comum, do maior para o menor trecho</caption>
+        <thead>
+          <tr>
+            <th scope="col">Código do CAR do vizinho</th>
+            <th scope="col">Área em comum (hectares)</th>
+            <th scope="col">Parte do imóvel menor</th>
+            <th scope="col">Observação</th>
+          </tr>
+        </thead>
+        <tbody id="carta-linhas"></tbody>
+      </table>
+
+      <h2>O que isso quer dizer</h2>
+      <p>Na base pública, o desenho deste imóvel ocupa uma parte da mesma área que o desenho de outro imóvel. Isso é só um sinal. Pode ser erro no desenho de um dos dois, uma divisa desenhada de jeito diferente ou uma situação de posse que precisa ser explicada. Não quer dizer que alguém perdeu terra.</p>
+
+      <h2>Três caminhos</h2>
+      <ol>
+        <li>Conversar com o vizinho. Mostrem esta carta um ao outro e vejam juntos onde fica a divisa.</li>
+        <li>Pedir ajuda de graça para conferir o desenho: sindicato rural ou extensão rural (em Pernambuco, o IPA).</li>
+        <li>Se o desenho estiver errado, corrigir no Portal do CAR (gov.br/car), com a conta gov.br. Se estiver certo, guardar esta carta para explicar quando o órgão perguntar.</li>
+      </ol>
+      <p><strong>A notificação e a correção do CAR só se fazem nas plataformas oficiais indicadas pelo MGI, como o Portal do CAR (gov.br/car) e a Caixa Postal gov.br. O atendimento oficial é gratuito.</strong></p>
+
+      <h2>De onde vêm os números</h2>
+      <p id="carta-fonte"></p>
+      <div class="botoes"><button type="button" id="imprimir">Imprimir a carta</button></div>
+    </section>
+  </main>
+  <script src="/carta.js"></script>
+</body>
+</html>

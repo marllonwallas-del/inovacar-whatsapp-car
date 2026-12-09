@@ -63,4 +63,5 @@ export const M = {
     'Seu pedido já foi enviado. Uma pessoa vai responder por aqui.\nSe quiser voltar ao menu, digite menu.',
   tchau: 'Até logo! Quando precisar, é só mandar oi.',
   proximo: 'Quer outra coisa? Digite menu.',
+  vizinhosSemCodigo: 'Para ver os vizinhos, primeiro mande o código do seu CAR. Digite 1.',
 };

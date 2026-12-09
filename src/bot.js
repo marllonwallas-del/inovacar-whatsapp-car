@@ -11,6 +11,7 @@ import { normalizar } from './text.js';
 import { criarSessoes } from './sessions.js';
 import { criarLogger } from './logger.js';
 import { obterLLM, INTENCOES_LLM } from './llm/index.js';
+import { avisoVizinhos, mensagensVizinhos } from './vizinhos.js';
 
 export const ESTADOS = ['INICIO', 'MENU', 'AGUARDA_CODIGO', 'AGUARDA_NOTIFICACAO', 'AGUARDA_NOTIFICACAO_MAIS', 'COM_PESSOA'];
 const MAX_TENTATIVAS_CODIGO = 3;
@@ -24,6 +25,7 @@ const GLOBAIS = [
   ['audio', /^(audio|ouvir|falar em audio|manda audio)$/],
   ['privacidade', /^(privacidade|lgpd|meus dados)$/],
   ['mais', /^(mais|proximo|continuar)$/],
+  ['vizinhos', /^(vizinhos?|ver vizinhos|carta de vizinhanca)$/],
 ];
 const INTENCOES_TEXTO = [
   ['pessoa', /\b(pessoa|atendente|humano|tecnico|alguem|atendimento)\b/],
@@ -49,6 +51,8 @@ export function criarAssistente({
   pendencias = carregarPendencias(),
   beneficios = carregarBeneficios(),
   agora = () => new Date(),
+  vizinhos = null, // tabela de pares (src/vizinhos.js); sem ela, o assistente não fala de vizinhos
+  urlBase = '',
 } = {}) {
   if (!fonte) throw new Error('fonte de dados obrigatória');
   const classificar = criarClassificador(pendencias);
@@ -109,8 +113,24 @@ export function criarAssistente({
       codigo: imovel.codigo, uf: imovel.uf, status: imovel.status, condicao: imovel.condicao,
       modulosFiscais: imovel.modulosFiscais, pequeno: ehPequeno(imovel.modulosFiscais), data: imovel.fonte?.data,
     };
-    out.push(...explicarImovel(imovel), M.menu);
+    out.push(...explicarImovel(imovel));
+    const n = vizinhos ? vizinhos.de(imovel.codigo).length : 0;
+    s.dados.imovel.vizinhos = n;
+    if (n) out.push(avisoVizinhos(n));
+    out.push(M.menu);
     s.estado = 'MENU';
+  }
+
+  function mostrarVizinhos(s, out) {
+    const im = s.dados.imovel;
+    if (!vizinhos || !im) {
+      out.push(M.vizinhosSemCodigo);
+      return;
+    }
+    const lista = vizinhos.de(im.codigo);
+    marcar(s, 'vizinhos');
+    log(s, 'vizinhos', { qtd: lista.length });
+    out.push(...mensagensVizinhos(im.codigo, lista, { urlBase }), M.proximo);
   }
 
   function mostrarPendencias(s, out) {
@@ -151,7 +171,7 @@ export function criarAssistente({
       canal,
       assuntos: [...s.historico],
       imovel: im
-        ? { codigo_car: im.codigo, situacao: im.status, condicao: im.condicao, modulos_fiscais: im.modulosFiscais, pequeno_imovel: im.pequeno, data_base: im.data }
+        ? { codigo_car: im.codigo, situacao: im.status, condicao: im.condicao, modulos_fiscais: im.modulosFiscais, pequeno_imovel: im.pequeno, data_base: im.data, vizinhos_com_trecho_em_comum: im.vizinhos ?? 0 }
         : null,
       pendencias: s.dados.pendencias ?? [],
       tentativas_codigo_invalido: s.dados.tentativas ?? 0,
@@ -162,6 +182,7 @@ export function criarAssistente({
       `Pedido ${protocolo}, canal ${canal}.`,
       `Assuntos: ${resumo.assuntos.length ? resumo.assuntos.join(', ') : 'nenhum ainda'}.`,
       im ? `Imóvel ${im.codigo}: situação ${im.status}, ${im.condicao}, ${im.modulosFiscais} MF, ${im.pequeno ? 'pequeno imóvel' : 'acima de 4 MF'} (base ${im.data}).` : 'Imóvel: não consultado.',
+      im?.vizinhos ? `Vizinhos com trecho em comum na base pública: ${im.vizinhos}.` : null,
       `Pendências reconhecidas: ${resumo.pendencias.length ? resumo.pendencias.join(', ') : 'nenhuma'}.`,
       resumo.tentativas_codigo_invalido ? `Teve dificuldade com o código (${resumo.tentativas_codigo_invalido} tentativas).` : null,
       resumo.dado_pessoal_removido ? 'O produtor digitou um dado pessoal, que foi removido.' : null,
@@ -248,6 +269,8 @@ export function criarAssistente({
       out.push(M.privacidade);
     } else if (global === 'menu') {
       handoff = await executar(s, 'menu', out, canal);
+    } else if (global === 'vizinhos') {
+      mostrarVizinhos(s, out);
     } else if (global === 'mais') {
       if (s.estado === 'AGUARDA_NOTIFICACAO_MAIS') mostrarPendencias(s, out);
       else out.push(M.semMais);
@@ -292,5 +315,5 @@ export function criarAssistente({
     return resto.replace(/[^a-z0-9]+/g, '').length <= 5;
   }
 
-  return { responder, sessoes, logger, handoffs };
+  return { responder, sessoes, logger, handoffs, vizinhos };
 }

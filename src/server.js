@@ -11,9 +11,14 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { montarAssistente } from './app.js';
 import { processarWhatsapp, verificarHub, assinaturaValida } from './channels/whatsapp.js';
+import { carregarVizinhos } from './vizinhos.js';
+import { validarCodigo } from './carCode.js';
 
 const PUBLICO = fileURLToPath(new URL('../public/', import.meta.url));
-const ESTATICOS = { '/': 'index.html', '/app.js': 'app.js', '/style.css': 'style.css' };
+const ESTATICOS = {
+  '/': 'index.html', '/app.js': 'app.js', '/style.css': 'style.css', '/acessibilidade.html': 'acessibilidade.html',
+  '/carta.html': 'carta.html', '/carta.js': 'carta.js',
+};
 const TIPOS = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8' };
 const LIMITE_CORPO = 64 * 1024;
 
@@ -55,7 +60,7 @@ function json(buf) {
   }
 }
 
-export function criarServidor({ assistente = montarAssistente(), env = process.env } = {}) {
+export function criarServidor({ assistente = montarAssistente(), env = process.env, vizinhos = assistente.vizinhos ?? carregarVizinhos() } = {}) {
   return http.createServer(async (req, res) => {
     try {
       const url = new URL(req.url, 'http://localhost');
@@ -66,6 +71,18 @@ export function criarServidor({ assistente = montarAssistente(), env = process.e
         return enviar(res, 200, await readFile(path.join(PUBLICO, arq), 'utf8'), TIPOS[path.extname(arq)]);
       }
       if (rota === 'GET /health') return enviar(res, 200, { ok: true });
+
+      // Vizinhos com trecho em comum (tabela pré-calculada). Só leitura; nada é guardado.
+      if (rota === 'GET /api/vizinhos') {
+        const v = validarCodigo(url.searchParams.get('codigo') ?? '');
+        if (!v.ok) return enviar(res, 400, { erro: 'código do CAR inválido', motivo: v.motivo });
+        return enviar(res, 200, {
+          codigo: v.codigo,
+          vizinhos: vizinhos.de(v.codigo),
+          fonte: vizinhos.meta,
+          aviso: 'Trecho em comum na base pública é sinal, não prova de erro. A correção do CAR só se faz nas plataformas oficiais.',
+        });
+      }
 
       if (rota === 'GET /webhook/whatsapp') {
         const v = verificarHub(url.searchParams, env.WA_VERIFY_TOKEN);

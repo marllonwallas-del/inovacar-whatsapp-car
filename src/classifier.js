@@ -1,4 +1,4 @@
-// Classificador de pendências por palavras-chave (determinístico, sem IA).
+// Classificador de pendências por palavras-chave (determinístico, por regras fixas).
 // O conteúdo fica em content/pendencias.json, editável por quem revisa.
 import { readFileSync } from 'node:fs';
 import { normalizar } from './text.js';

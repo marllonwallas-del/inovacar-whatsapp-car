@@ -1,0 +1,649 @@
+data,nivel,uf,cod_ibge,dimensao,valor,n
+2026-12-09,UF,AC,,condicao,Aguardando análise,48414
+2026-12-09,UF,AC,,condicao,"Aguardando análise, após revisão ou atendimento da notificação",0
+2026-12-09,UF,AC,,condicao,Analisado sem pendências,1
+2026-12-09,UF,AC,,condicao,"Analisado, aguardando atendimento a notificação",2599
+2026-12-09,UF,AC,,condicao,"Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",1608
+2026-12-09,UF,AC,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012",228
+2026-12-09,UF,AC,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",0
+2026-12-09,UF,AC,,condicao,"Analisado, em regularização ambiental (Lei nº 12.651/2012)",292
+2026-12-09,UF,AC,,condicao,Cancelado por alteração na base de munícipios,0
+2026-12-09,UF,AC,,condicao,Cancelado por decisão administrativa,5664
+2026-12-09,UF,AC,,condicao,Cancelado por decisão judicial,3
+2026-12-09,UF,AC,,condicao,Cancelado por solicitação do proprietário/possuidor,1
+2026-12-09,UF,AC,,condicao,Em análise,4554
+2026-12-09,UF,AC,,condicao,__outras__,0
+2026-12-09,UF,AC,,status,AT,52586
+2026-12-09,UF,AC,,status,CA,5669
+2026-12-09,UF,AC,,status,PE,5077
+2026-12-09,UF,AC,,status,SU,32
+2026-12-09,UF,AC,,status,__outras__,0
+2026-12-09,UF,AC,,tipo,AST,128
+2026-12-09,UF,AC,,tipo,IRU,63224
+2026-12-09,UF,AC,,tipo,PCT,12
+2026-12-09,UF,AC,,tipo,__outras__,0
+2026-12-09,UF,AC,,total,,63364
+2026-12-09,UF,AL,,condicao,Aguardando análise,20101
+2026-12-09,UF,AL,,condicao,"Aguardando análise, após revisão ou atendimento da notificação",1579
+2026-12-09,UF,AL,,condicao,Analisado sem pendências,0
+2026-12-09,UF,AL,,condicao,"Analisado, aguardando atendimento a notificação",97237
+2026-12-09,UF,AL,,condicao,"Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",732
+2026-12-09,UF,AL,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012",19560
+2026-12-09,UF,AL,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",1281
+2026-12-09,UF,AL,,condicao,"Analisado, em regularização ambiental (Lei nº 12.651/2012)",0
+2026-12-09,UF,AL,,condicao,Cancelado por alteração na base de munícipios,0
+2026-12-09,UF,AL,,condicao,Cancelado por decisão administrativa,2226
+2026-12-09,UF,AL,,condicao,Cancelado por decisão judicial,16
+2026-12-09,UF,AL,,condicao,Cancelado por solicitação do proprietário/possuidor,89
+2026-12-09,UF,AL,,condicao,Em análise,1218
+2026-12-09,UF,AL,,condicao,__outras__,0
+2026-12-09,UF,AL,,status,AT,134806
+2026-12-09,UF,AL,,status,CA,2332
+2026-12-09,UF,AL,,status,PE,4347
+2026-12-09,UF,AL,,status,SU,2554
+2026-12-09,UF,AL,,status,__outras__,0
+2026-12-09,UF,AL,,tipo,AST,305
+2026-12-09,UF,AL,,tipo,IRU,142523
+2026-12-09,UF,AL,,tipo,PCT,1211
+2026-12-09,UF,AL,,tipo,__outras__,0
+2026-12-09,UF,AL,,total,,144039
+2026-12-09,UF,AM,,condicao,Aguardando análise,42935
+2026-12-09,UF,AM,,condicao,"Aguardando análise, após revisão ou atendimento da notificação",973
+2026-12-09,UF,AM,,condicao,Analisado sem pendências,0
+2026-12-09,UF,AM,,condicao,"Analisado, aguardando atendimento a notificação",24509
+2026-12-09,UF,AM,,condicao,"Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",1800
+2026-12-09,UF,AM,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012",1874
+2026-12-09,UF,AM,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",1053
+2026-12-09,UF,AM,,condicao,"Analisado, em regularização ambiental (Lei nº 12.651/2012)",0
+2026-12-09,UF,AM,,condicao,Cancelado por alteração na base de munícipios,0
+2026-12-09,UF,AM,,condicao,Cancelado por decisão administrativa,3257
+2026-12-09,UF,AM,,condicao,Cancelado por decisão judicial,293
+2026-12-09,UF,AM,,condicao,Cancelado por solicitação do proprietário/possuidor,21
+2026-12-09,UF,AM,,condicao,Em análise,22415
+2026-12-09,UF,AM,,condicao,__outras__,0
+2026-12-09,UF,AM,,status,AT,78694
+2026-12-09,UF,AM,,status,CA,3572
+2026-12-09,UF,AM,,status,PE,8894
+2026-12-09,UF,AM,,status,SU,7970
+2026-12-09,UF,AM,,status,__outras__,0
+2026-12-09,UF,AM,,tipo,AST,5571
+2026-12-09,UF,AM,,tipo,IRU,93487
+2026-12-09,UF,AM,,tipo,PCT,72
+2026-12-09,UF,AM,,tipo,__outras__,0
+2026-12-09,UF,AM,,total,,99130
+2026-12-09,UF,AP,,condicao,Aguardando análise,5326
+2026-12-09,UF,AP,,condicao,"Aguardando análise, após revisão ou atendimento da notificação",338
+2026-12-09,UF,AP,,condicao,Analisado sem pendências,0
+2026-12-09,UF,AP,,condicao,"Analisado, aguardando atendimento a notificação",8116
+2026-12-09,UF,AP,,condicao,"Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",324
+2026-12-09,UF,AP,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012",1022
+2026-12-09,UF,AP,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",526
+2026-12-09,UF,AP,,condicao,"Analisado, em regularização ambiental (Lei nº 12.651/2012)",0
+2026-12-09,UF,AP,,condicao,Cancelado por alteração na base de munícipios,0
+2026-12-09,UF,AP,,condicao,Cancelado por decisão administrativa,475
+2026-12-09,UF,AP,,condicao,Cancelado por decisão judicial,347
+2026-12-09,UF,AP,,condicao,Cancelado por solicitação do proprietário/possuidor,110
+2026-12-09,UF,AP,,condicao,Em análise,1263
+2026-12-09,UF,AP,,condicao,__outras__,0
+2026-12-09,UF,AP,,status,AT,13858
+2026-12-09,UF,AP,,status,CA,933
+2026-12-09,UF,AP,,status,PE,2913
+2026-12-09,UF,AP,,status,SU,143
+2026-12-09,UF,AP,,status,__outras__,0
+2026-12-09,UF,AP,,tipo,AST,421
+2026-12-09,UF,AP,,tipo,IRU,17411
+2026-12-09,UF,AP,,tipo,PCT,15
+2026-12-09,UF,AP,,tipo,__outras__,0
+2026-12-09,UF,AP,,total,,17847
+2026-12-09,UF,BA,,condicao,Aguardando análise,1336734
+2026-12-09,UF,BA,,condicao,"Aguardando análise, após revisão ou atendimento da notificação",0
+2026-12-09,UF,BA,,condicao,Analisado sem pendências,0
+2026-12-09,UF,BA,,condicao,"Analisado, aguardando atendimento a notificação",0
+2026-12-09,UF,BA,,condicao,"Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",0
+2026-12-09,UF,BA,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012",0
+2026-12-09,UF,BA,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",0
+2026-12-09,UF,BA,,condicao,"Analisado, em regularização ambiental (Lei nº 12.651/2012)",0
+2026-12-09,UF,BA,,condicao,Cancelado por alteração na base de munícipios,8
+2026-12-09,UF,BA,,condicao,Cancelado por decisão administrativa,2819
+2026-12-09,UF,BA,,condicao,Cancelado por decisão judicial,97
+2026-12-09,UF,BA,,condicao,Cancelado por solicitação do proprietário/possuidor,0
+2026-12-09,UF,BA,,condicao,Em análise,0
+2026-12-09,UF,BA,,condicao,__outras__,0
+2026-12-09,UF,BA,,status,AT,1333020
+2026-12-09,UF,BA,,status,CA,2924
+2026-12-09,UF,BA,,status,PE,3663
+2026-12-09,UF,BA,,status,SU,51
+2026-12-09,UF,BA,,status,__outras__,0
+2026-12-09,UF,BA,,tipo,AST,897
+2026-12-09,UF,BA,,tipo,IRU,1338106
+2026-12-09,UF,BA,,tipo,PCT,655
+2026-12-09,UF,BA,,tipo,__outras__,0
+2026-12-09,UF,BA,,total,,1339658
+2026-12-09,UF,CE,,condicao,Aguardando análise,83273
+2026-12-09,UF,CE,,condicao,"Aguardando análise, após revisão ou atendimento da notificação",21198
+2026-12-09,UF,CE,,condicao,Analisado sem pendências,3
+2026-12-09,UF,CE,,condicao,"Analisado, aguardando atendimento a notificação",203532
+2026-12-09,UF,CE,,condicao,"Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",5369
+2026-12-09,UF,CE,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012",61635
+2026-12-09,UF,CE,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",6765
+2026-12-09,UF,CE,,condicao,"Analisado, em regularização ambiental (Lei nº 12.651/2012)",0
+2026-12-09,UF,CE,,condicao,Cancelado por alteração na base de munícipios,4
+2026-12-09,UF,CE,,condicao,Cancelado por decisão administrativa,4640
+2026-12-09,UF,CE,,condicao,Cancelado por decisão judicial,4
+2026-12-09,UF,CE,,condicao,Cancelado por solicitação do proprietário/possuidor,0
+2026-12-09,UF,CE,,condicao,Em análise,24512
+2026-12-09,UF,CE,,condicao,__outras__,0
+2026-12-09,UF,CE,,status,AT,400992
+2026-12-09,UF,CE,,status,CA,4648
+2026-12-09,UF,CE,,status,PE,5242
+2026-12-09,UF,CE,,status,SU,53
+2026-12-09,UF,CE,,status,__outras__,0
+2026-12-09,UF,CE,,tipo,AST,1081
+2026-12-09,UF,CE,,tipo,IRU,409850
+2026-12-09,UF,CE,,tipo,PCT,4
+2026-12-09,UF,CE,,tipo,__outras__,0
+2026-12-09,UF,CE,,total,,410935
+2026-12-09,UF,DF,,condicao,Aguardando análise,19600
+2026-12-09,UF,DF,,condicao,"Aguardando análise, após revisão ou atendimento da notificação",147
+2026-12-09,UF,DF,,condicao,Analisado sem pendências,0
+2026-12-09,UF,DF,,condicao,"Analisado, aguardando atendimento a notificação",819
+2026-12-09,UF,DF,,condicao,"Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",60
+2026-12-09,UF,DF,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012",94
+2026-12-09,UF,DF,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",5
+2026-12-09,UF,DF,,condicao,"Analisado, em regularização ambiental (Lei nº 12.651/2012)",0
+2026-12-09,UF,DF,,condicao,Cancelado por alteração na base de munícipios,3
+2026-12-09,UF,DF,,condicao,Cancelado por decisão administrativa,215
+2026-12-09,UF,DF,,condicao,Cancelado por decisão judicial,4
+2026-12-09,UF,DF,,condicao,Cancelado por solicitação do proprietário/possuidor,2
+2026-12-09,UF,DF,,condicao,Em análise,102
+2026-12-09,UF,DF,,condicao,__outras__,0
+2026-12-09,UF,DF,,status,AT,20198
+2026-12-09,UF,DF,,status,CA,224
+2026-12-09,UF,DF,,status,PE,143
+2026-12-09,UF,DF,,status,SU,486
+2026-12-09,UF,DF,,status,__outras__,0
+2026-12-09,UF,DF,,tipo,AST,7
+2026-12-09,UF,DF,,tipo,IRU,21044
+2026-12-09,UF,DF,,tipo,PCT,0
+2026-12-09,UF,DF,,tipo,__outras__,0
+2026-12-09,UF,DF,,total,,21051
+2026-12-09,UF,ES,,condicao,Aguardando análise,38666
+2026-12-09,UF,ES,,condicao,"Aguardando análise, após revisão ou atendimento da notificação",0
+2026-12-09,UF,ES,,condicao,Analisado sem pendências,0
+2026-12-09,UF,ES,,condicao,"Analisado, aguardando atendimento a notificação",0
+2026-12-09,UF,ES,,condicao,"Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",51921
+2026-12-09,UF,ES,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012",22568
+2026-12-09,UF,ES,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",0
+2026-12-09,UF,ES,,condicao,"Analisado, em regularização ambiental (Lei nº 12.651/2012)",0
+2026-12-09,UF,ES,,condicao,Cancelado por alteração na base de munícipios,0
+2026-12-09,UF,ES,,condicao,Cancelado por decisão administrativa,2427
+2026-12-09,UF,ES,,condicao,Cancelado por decisão judicial,3
+2026-12-09,UF,ES,,condicao,Cancelado por solicitação do proprietário/possuidor,0
+2026-12-09,UF,ES,,condicao,Em análise,15671
+2026-12-09,UF,ES,,condicao,__outras__,0
+2026-12-09,UF,ES,,status,AT,126988
+2026-12-09,UF,ES,,status,CA,2430
+2026-12-09,UF,ES,,status,PE,1838
+2026-12-09,UF,ES,,status,SU,0
+2026-12-09,UF,ES,,status,__outras__,0
+2026-12-09,UF,ES,,tipo,AST,14
+2026-12-09,UF,ES,,tipo,IRU,131241
+2026-12-09,UF,ES,,tipo,PCT,1
+2026-12-09,UF,ES,,tipo,__outras__,0
+2026-12-09,UF,ES,,total,,131256
+2026-12-09,UF,GO,,condicao,Aguardando análise,222045
+2026-12-09,UF,GO,,condicao,"Aguardando análise, após revisão ou atendimento da notificação",1169
+2026-12-09,UF,GO,,condicao,Analisado sem pendências,0
+2026-12-09,UF,GO,,condicao,"Analisado, aguardando atendimento a notificação",19653
+2026-12-09,UF,GO,,condicao,"Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",106
+2026-12-09,UF,GO,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012",41
+2026-12-09,UF,GO,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",18
+2026-12-09,UF,GO,,condicao,"Analisado, em regularização ambiental (Lei nº 12.651/2012)",0
+2026-12-09,UF,GO,,condicao,Cancelado por alteração na base de munícipios,19
+2026-12-09,UF,GO,,condicao,Cancelado por decisão administrativa,2271
+2026-12-09,UF,GO,,condicao,Cancelado por decisão judicial,3
+2026-12-09,UF,GO,,condicao,Cancelado por solicitação do proprietário/possuidor,609
+2026-12-09,UF,GO,,condicao,Em análise,13
+2026-12-09,UF,GO,,condicao,__outras__,0
+2026-12-09,UF,GO,,status,AT,241632
+2026-12-09,UF,GO,,status,CA,2903
+2026-12-09,UF,GO,,status,PE,1410
+2026-12-09,UF,GO,,status,SU,1
+2026-12-09,UF,GO,,status,__outras__,1
+2026-12-09,UF,GO,,tipo,AST,1524
+2026-12-09,UF,GO,,tipo,IRU,244404
+2026-12-09,UF,GO,,tipo,PCT,19
+2026-12-09,UF,GO,,tipo,__outras__,0
+2026-12-09,UF,GO,,total,,245947
+2026-12-09,UF,MA,,condicao,Aguardando análise,376928
+2026-12-09,UF,MA,,condicao,"Aguardando análise, após revisão ou atendimento da notificação",2298
+2026-12-09,UF,MA,,condicao,Analisado sem pendências,0
+2026-12-09,UF,MA,,condicao,"Analisado, aguardando atendimento a notificação",22996
+2026-12-09,UF,MA,,condicao,"Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",1252
+2026-12-09,UF,MA,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012",6924
+2026-12-09,UF,MA,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",196
+2026-12-09,UF,MA,,condicao,"Analisado, em regularização ambiental (Lei nº 12.651/2012)",0
+2026-12-09,UF,MA,,condicao,Cancelado por alteração na base de munícipios,0
+2026-12-09,UF,MA,,condicao,Cancelado por decisão administrativa,5386
+2026-12-09,UF,MA,,condicao,Cancelado por decisão judicial,6
+2026-12-09,UF,MA,,condicao,Cancelado por solicitação do proprietário/possuidor,24
+2026-12-09,UF,MA,,condicao,Em análise,4337
+2026-12-09,UF,MA,,condicao,__outras__,0
+2026-12-09,UF,MA,,status,AT,409317
+2026-12-09,UF,MA,,status,CA,5416
+2026-12-09,UF,MA,,status,PE,5598
+2026-12-09,UF,MA,,status,SU,16
+2026-12-09,UF,MA,,status,__outras__,0
+2026-12-09,UF,MA,,tipo,AST,3391
+2026-12-09,UF,MA,,tipo,IRU,416260
+2026-12-09,UF,MA,,tipo,PCT,696
+2026-12-09,UF,MA,,tipo,__outras__,0
+2026-12-09,UF,MA,,total,,420347
+2026-12-09,UF,MG,,condicao,Aguardando análise,888228
+2026-12-09,UF,MG,,condicao,"Aguardando análise, após revisão ou atendimento da notificação",12406
+2026-12-09,UF,MG,,condicao,Analisado sem pendências,0
+2026-12-09,UF,MG,,condicao,"Analisado, aguardando atendimento a notificação",161564
+2026-12-09,UF,MG,,condicao,"Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",3320
+2026-12-09,UF,MG,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012",42827
+2026-12-09,UF,MG,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",57243
+2026-12-09,UF,MG,,condicao,"Analisado, em regularização ambiental (Lei nº 12.651/2012)",0
+2026-12-09,UF,MG,,condicao,Cancelado por alteração na base de munícipios,0
+2026-12-09,UF,MG,,condicao,Cancelado por decisão administrativa,5245
+2026-12-09,UF,MG,,condicao,Cancelado por decisão judicial,6
+2026-12-09,UF,MG,,condicao,Cancelado por solicitação do proprietário/possuidor,4398
+2026-12-09,UF,MG,,condicao,Em análise,11258
+2026-12-09,UF,MG,,condicao,__outras__,3
+2026-12-09,UF,MG,,status,AT,1168227
+2026-12-09,UF,MG,,status,CA,9662
+2026-12-09,UF,MG,,status,PE,7732
+2026-12-09,UF,MG,,status,SU,877
+2026-12-09,UF,MG,,status,__outras__,0
+2026-12-09,UF,MG,,tipo,AST,422
+2026-12-09,UF,MG,,tipo,IRU,1185960
+2026-12-09,UF,MG,,tipo,PCT,116
+2026-12-09,UF,MG,,tipo,__outras__,0
+2026-12-09,UF,MG,,total,,1186498
+2026-12-09,UF,MS,,condicao,Aguardando análise,36952
+2026-12-09,UF,MS,,condicao,"Aguardando análise, após revisão ou atendimento da notificação",2290
+2026-12-09,UF,MS,,condicao,Analisado sem pendências,32
+2026-12-09,UF,MS,,condicao,"Analisado, aguardando atendimento a notificação",36830
+2026-12-09,UF,MS,,condicao,"Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",413
+2026-12-09,UF,MS,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012",8742
+2026-12-09,UF,MS,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",3454
+2026-12-09,UF,MS,,condicao,"Analisado, em regularização ambiental (Lei nº 12.651/2012)",0
+2026-12-09,UF,MS,,condicao,Cancelado por alteração na base de munícipios,0
+2026-12-09,UF,MS,,condicao,Cancelado por decisão administrativa,1740
+2026-12-09,UF,MS,,condicao,Cancelado por decisão judicial,0
+2026-12-09,UF,MS,,condicao,Cancelado por solicitação do proprietário/possuidor,30
+2026-12-09,UF,MS,,condicao,Em análise,239
+2026-12-09,UF,MS,,condicao,__outras__,0
+2026-12-09,UF,MS,,status,AT,87415
+2026-12-09,UF,MS,,status,CA,1774
+2026-12-09,UF,MS,,status,PE,1533
+2026-12-09,UF,MS,,status,SU,0
+2026-12-09,UF,MS,,status,__outras__,0
+2026-12-09,UF,MS,,tipo,AST,630
+2026-12-09,UF,MS,,tipo,IRU,90088
+2026-12-09,UF,MS,,tipo,PCT,4
+2026-12-09,UF,MS,,tipo,__outras__,0
+2026-12-09,UF,MS,,total,,90722
+2026-12-09,UF,MT,,condicao,Aguardando análise,136679
+2026-12-09,UF,MT,,condicao,"Aguardando análise, após revisão ou atendimento da notificação",0
+2026-12-09,UF,MT,,condicao,Analisado sem pendências,0
+2026-12-09,UF,MT,,condicao,"Analisado, aguardando atendimento a notificação",21107
+2026-12-09,UF,MT,,condicao,"Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",29465
+2026-12-09,UF,MT,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012",7064
+2026-12-09,UF,MT,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",0
+2026-12-09,UF,MT,,condicao,"Analisado, em regularização ambiental (Lei nº 12.651/2012)",1448
+2026-12-09,UF,MT,,condicao,Cancelado por alteração na base de munícipios,1
+2026-12-09,UF,MT,,condicao,Cancelado por decisão administrativa,15690
+2026-12-09,UF,MT,,condicao,Cancelado por decisão judicial,331
+2026-12-09,UF,MT,,condicao,Cancelado por solicitação do proprietário/possuidor,0
+2026-12-09,UF,MT,,condicao,Em análise,10680
+2026-12-09,UF,MT,,condicao,__outras__,0
+2026-12-09,UF,MT,,status,AT,171223
+2026-12-09,UF,MT,,status,CA,16024
+2026-12-09,UF,MT,,status,PE,8543
+2026-12-09,UF,MT,,status,SU,26675
+2026-12-09,UF,MT,,status,__outras__,0
+2026-12-09,UF,MT,,tipo,AST,429
+2026-12-09,UF,MT,,tipo,IRU,222035
+2026-12-09,UF,MT,,tipo,PCT,1
+2026-12-09,UF,MT,,tipo,__outras__,0
+2026-12-09,UF,MT,,total,,222465
+2026-12-09,UF,PA,,condicao,Aguardando análise,32520
+2026-12-09,UF,PA,,condicao,"Aguardando análise, após revisão ou atendimento da notificação",0
+2026-12-09,UF,PA,,condicao,Analisado sem pendências,27990
+2026-12-09,UF,PA,,condicao,"Analisado, aguardando atendimento a notificação",264625
+2026-12-09,UF,PA,,condicao,"Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",14273
+2026-12-09,UF,PA,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012",5272
+2026-12-09,UF,PA,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",0
+2026-12-09,UF,PA,,condicao,"Analisado, em regularização ambiental (Lei nº 12.651/2012)",0
+2026-12-09,UF,PA,,condicao,Cancelado por alteração na base de munícipios,0
+2026-12-09,UF,PA,,condicao,Cancelado por decisão administrativa,47041
+2026-12-09,UF,PA,,condicao,Cancelado por decisão judicial,491
+2026-12-09,UF,PA,,condicao,Cancelado por solicitação do proprietário/possuidor,0
+2026-12-09,UF,PA,,condicao,Em análise,1920
+2026-12-09,UF,PA,,condicao,__outras__,0
+2026-12-09,UF,PA,,status,AT,146459
+2026-12-09,UF,PA,,status,CA,47697
+2026-12-09,UF,PA,,status,PE,103714
+2026-12-09,UF,PA,,status,SU,96262
+2026-12-09,UF,PA,,status,__outras__,0
+2026-12-09,UF,PA,,tipo,AST,3362
+2026-12-09,UF,PA,,tipo,IRU,390567
+2026-12-09,UF,PA,,tipo,PCT,203
+2026-12-09,UF,PA,,tipo,__outras__,0
+2026-12-09,UF,PA,,total,,394132
+2026-12-09,UF,PB,,condicao,Aguardando análise,200775
+2026-12-09,UF,PB,,condicao,"Aguardando análise, após revisão ou atendimento da notificação",1677
+2026-12-09,UF,PB,,condicao,Analisado sem pendências,0
+2026-12-09,UF,PB,,condicao,"Analisado, aguardando atendimento a notificação",4471
+2026-12-09,UF,PB,,condicao,"Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",53
+2026-12-09,UF,PB,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012",7380
+2026-12-09,UF,PB,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",5877
+2026-12-09,UF,PB,,condicao,"Analisado, em regularização ambiental (Lei nº 12.651/2012)",0
+2026-12-09,UF,PB,,condicao,Cancelado por alteração na base de munícipios,0
+2026-12-09,UF,PB,,condicao,Cancelado por decisão administrativa,1039
+2026-12-09,UF,PB,,condicao,Cancelado por decisão judicial,0
+2026-12-09,UF,PB,,condicao,Cancelado por solicitação do proprietário/possuidor,2
+2026-12-09,UF,PB,,condicao,Em análise,162
+2026-12-09,UF,PB,,condicao,__outras__,0
+2026-12-09,UF,PB,,status,AT,219350
+2026-12-09,UF,PB,,status,CA,1048
+2026-12-09,UF,PB,,status,PE,1038
+2026-12-09,UF,PB,,status,SU,0
+2026-12-09,UF,PB,,status,__outras__,0
+2026-12-09,UF,PB,,tipo,AST,1772
+2026-12-09,UF,PB,,tipo,IRU,219659
+2026-12-09,UF,PB,,tipo,PCT,5
+2026-12-09,UF,PB,,tipo,__outras__,0
+2026-12-09,UF,PB,,total,,221436
+2026-12-09,UF,PE,,condicao,Aguardando análise,423542
+2026-12-09,UF,PE,,condicao,"Aguardando análise, após revisão ou atendimento da notificação",337
+2026-12-09,UF,PE,,condicao,Analisado sem pendências,0
+2026-12-09,UF,PE,,condicao,"Analisado, aguardando atendimento a notificação",404
+2026-12-09,UF,PE,,condicao,"Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",2
+2026-12-09,UF,PE,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012",9746
+2026-12-09,UF,PE,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",418
+2026-12-09,UF,PE,,condicao,"Analisado, em regularização ambiental (Lei nº 12.651/2012)",0
+2026-12-09,UF,PE,,condicao,Cancelado por alteração na base de munícipios,17
+2026-12-09,UF,PE,,condicao,Cancelado por decisão administrativa,2030
+2026-12-09,UF,PE,,condicao,Cancelado por decisão judicial,1
+2026-12-09,UF,PE,,condicao,Cancelado por solicitação do proprietário/possuidor,8
+2026-12-09,UF,PE,,condicao,Em análise,77
+2026-12-09,UF,PE,,condicao,__outras__,0
+2026-12-09,UF,PE,,status,AT,433971
+2026-12-09,UF,PE,,status,CA,2056
+2026-12-09,UF,PE,,status,PE,555
+2026-12-09,UF,PE,,status,SU,0
+2026-12-09,UF,PE,,status,__outras__,0
+2026-12-09,UF,PE,,tipo,AST,967
+2026-12-09,UF,PE,,tipo,IRU,435495
+2026-12-09,UF,PE,,tipo,PCT,120
+2026-12-09,UF,PE,,tipo,__outras__,0
+2026-12-09,UF,PE,,total,,436582
+2026-12-09,UF,PI,,condicao,Aguardando análise,81416
+2026-12-09,UF,PI,,condicao,"Aguardando análise, após revisão ou atendimento da notificação",31081
+2026-12-09,UF,PI,,condicao,Analisado sem pendências,0
+2026-12-09,UF,PI,,condicao,"Analisado, aguardando atendimento a notificação",152780
+2026-12-09,UF,PI,,condicao,"Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",1271
+2026-12-09,UF,PI,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012",27470
+2026-12-09,UF,PI,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",41302
+2026-12-09,UF,PI,,condicao,"Analisado, em regularização ambiental (Lei nº 12.651/2012)",0
+2026-12-09,UF,PI,,condicao,Cancelado por alteração na base de munícipios,0
+2026-12-09,UF,PI,,condicao,Cancelado por decisão administrativa,2813
+2026-12-09,UF,PI,,condicao,Cancelado por decisão judicial,15
+2026-12-09,UF,PI,,condicao,Cancelado por solicitação do proprietário/possuidor,77
+2026-12-09,UF,PI,,condicao,Em análise,205
+2026-12-09,UF,PI,,condicao,__outras__,0
+2026-12-09,UF,PI,,status,AT,330191
+2026-12-09,UF,PI,,status,CA,2906
+2026-12-09,UF,PI,,status,PE,959
+2026-12-09,UF,PI,,status,SU,4374
+2026-12-09,UF,PI,,status,__outras__,0
+2026-12-09,UF,PI,,tipo,AST,700
+2026-12-09,UF,PI,,tipo,IRU,337571
+2026-12-09,UF,PI,,tipo,PCT,159
+2026-12-09,UF,PI,,tipo,__outras__,0
+2026-12-09,UF,PI,,total,,338430
+2026-12-09,UF,PR,,condicao,Aguardando análise,320309
+2026-12-09,UF,PR,,condicao,"Aguardando análise, após revisão ou atendimento da notificação",10977
+2026-12-09,UF,PR,,condicao,Analisado sem pendências,3
+2026-12-09,UF,PR,,condicao,"Analisado, aguardando atendimento a notificação",23490
+2026-12-09,UF,PR,,condicao,"Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",20492
+2026-12-09,UF,PR,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012",161436
+2026-12-09,UF,PR,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",12470
+2026-12-09,UF,PR,,condicao,"Analisado, em regularização ambiental (Lei nº 12.651/2012)",0
+2026-12-09,UF,PR,,condicao,Cancelado por alteração na base de munícipios,0
+2026-12-09,UF,PR,,condicao,Cancelado por decisão administrativa,6675
+2026-12-09,UF,PR,,condicao,Cancelado por decisão judicial,10
+2026-12-09,UF,PR,,condicao,Cancelado por solicitação do proprietário/possuidor,1
+2026-12-09,UF,PR,,condicao,Em análise,4153
+2026-12-09,UF,PR,,condicao,__outras__,0
+2026-12-09,UF,PR,,status,AT,549189
+2026-12-09,UF,PR,,status,CA,6694
+2026-12-09,UF,PR,,status,PE,4107
+2026-12-09,UF,PR,,status,SU,26
+2026-12-09,UF,PR,,status,__outras__,0
+2026-12-09,UF,PR,,tipo,AST,464
+2026-12-09,UF,PR,,tipo,IRU,559371
+2026-12-09,UF,PR,,tipo,PCT,181
+2026-12-09,UF,PR,,tipo,__outras__,0
+2026-12-09,UF,PR,,total,,560016
+2026-12-09,UF,RJ,,condicao,Aguardando análise,34757
+2026-12-09,UF,RJ,,condicao,"Aguardando análise, após revisão ou atendimento da notificação",1599
+2026-12-09,UF,RJ,,condicao,Analisado sem pendências,1
+2026-12-09,UF,RJ,,condicao,"Analisado, aguardando atendimento a notificação",30277
+2026-12-09,UF,RJ,,condicao,"Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",529
+2026-12-09,UF,RJ,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012",996
+2026-12-09,UF,RJ,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",114
+2026-12-09,UF,RJ,,condicao,"Analisado, em regularização ambiental (Lei nº 12.651/2012)",2
+2026-12-09,UF,RJ,,condicao,Cancelado por alteração na base de munícipios,0
+2026-12-09,UF,RJ,,condicao,Cancelado por decisão administrativa,613
+2026-12-09,UF,RJ,,condicao,Cancelado por decisão judicial,0
+2026-12-09,UF,RJ,,condicao,Cancelado por solicitação do proprietário/possuidor,225
+2026-12-09,UF,RJ,,condicao,Em análise,441
+2026-12-09,UF,RJ,,condicao,__outras__,2
+2026-12-09,UF,RJ,,status,AT,66878
+2026-12-09,UF,RJ,,status,CA,839
+2026-12-09,UF,RJ,,status,PE,1540
+2026-12-09,UF,RJ,,status,SU,299
+2026-12-09,UF,RJ,,status,__outras__,0
+2026-12-09,UF,RJ,,tipo,AST,68
+2026-12-09,UF,RJ,,tipo,IRU,69478
+2026-12-09,UF,RJ,,tipo,PCT,10
+2026-12-09,UF,RJ,,tipo,__outras__,0
+2026-12-09,UF,RJ,,total,,69556
+2026-12-09,UF,RN,,condicao,Aguardando análise,115762
+2026-12-09,UF,RN,,condicao,"Aguardando análise, após revisão ou atendimento da notificação",186
+2026-12-09,UF,RN,,condicao,Analisado sem pendências,0
+2026-12-09,UF,RN,,condicao,"Analisado, aguardando atendimento a notificação",1064
+2026-12-09,UF,RN,,condicao,"Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",22
+2026-12-09,UF,RN,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012",5
+2026-12-09,UF,RN,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",18
+2026-12-09,UF,RN,,condicao,"Analisado, em regularização ambiental (Lei nº 12.651/2012)",0
+2026-12-09,UF,RN,,condicao,Cancelado por alteração na base de munícipios,0
+2026-12-09,UF,RN,,condicao,Cancelado por decisão administrativa,625
+2026-12-09,UF,RN,,condicao,Cancelado por decisão judicial,0
+2026-12-09,UF,RN,,condicao,Cancelado por solicitação do proprietário/possuidor,397
+2026-12-09,UF,RN,,condicao,Em análise,66
+2026-12-09,UF,RN,,condicao,__outras__,0
+2026-12-09,UF,RN,,status,AT,116825
+2026-12-09,UF,RN,,status,CA,1022
+2026-12-09,UF,RN,,status,PE,211
+2026-12-09,UF,RN,,status,SU,87
+2026-12-09,UF,RN,,status,__outras__,0
+2026-12-09,UF,RN,,tipo,AST,3787
+2026-12-09,UF,RN,,tipo,IRU,114346
+2026-12-09,UF,RN,,tipo,PCT,12
+2026-12-09,UF,RN,,tipo,__outras__,0
+2026-12-09,UF,RN,,total,,118145
+2026-12-09,UF,RO,,condicao,Aguardando análise,122311
+2026-12-09,UF,RO,,condicao,"Aguardando análise, após revisão ou atendimento da notificação",0
+2026-12-09,UF,RO,,condicao,Analisado sem pendências,1476
+2026-12-09,UF,RO,,condicao,"Analisado, aguardando atendimento a notificação",53672
+2026-12-09,UF,RO,,condicao,"Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",10043
+2026-12-09,UF,RO,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012",232
+2026-12-09,UF,RO,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",0
+2026-12-09,UF,RO,,condicao,"Analisado, em regularização ambiental (Lei nº 12.651/2012)",0
+2026-12-09,UF,RO,,condicao,Cancelado por alteração na base de munícipios,0
+2026-12-09,UF,RO,,condicao,Cancelado por decisão administrativa,7509
+2026-12-09,UF,RO,,condicao,Cancelado por decisão judicial,2142
+2026-12-09,UF,RO,,condicao,Cancelado por solicitação do proprietário/possuidor,0
+2026-12-09,UF,RO,,condicao,Em análise,1107
+2026-12-09,UF,RO,,condicao,__outras__,1
+2026-12-09,UF,RO,,status,AT,169964
+2026-12-09,UF,RO,,status,CA,9652
+2026-12-09,UF,RO,,status,PE,18877
+2026-12-09,UF,RO,,status,SU,0
+2026-12-09,UF,RO,,status,__outras__,0
+2026-12-09,UF,RO,,tipo,AST,233
+2026-12-09,UF,RO,,tipo,IRU,198254
+2026-12-09,UF,RO,,tipo,PCT,6
+2026-12-09,UF,RO,,tipo,__outras__,0
+2026-12-09,UF,RO,,total,,198493
+2026-12-09,UF,RR,,condicao,Aguardando análise,25777
+2026-12-09,UF,RR,,condicao,"Aguardando análise, após revisão ou atendimento da notificação",215
+2026-12-09,UF,RR,,condicao,Analisado sem pendências,0
+2026-12-09,UF,RR,,condicao,"Analisado, aguardando atendimento a notificação",592
+2026-12-09,UF,RR,,condicao,"Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",247
+2026-12-09,UF,RR,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012",88
+2026-12-09,UF,RR,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",123
+2026-12-09,UF,RR,,condicao,"Analisado, em regularização ambiental (Lei nº 12.651/2012)",0
+2026-12-09,UF,RR,,condicao,Cancelado por alteração na base de munícipios,0
+2026-12-09,UF,RR,,condicao,Cancelado por decisão administrativa,2898
+2026-12-09,UF,RR,,condicao,Cancelado por decisão judicial,4
+2026-12-09,UF,RR,,condicao,Cancelado por solicitação do proprietário/possuidor,323
+2026-12-09,UF,RR,,condicao,Em análise,116
+2026-12-09,UF,RR,,condicao,__outras__,0
+2026-12-09,UF,RR,,status,AT,22727
+2026-12-09,UF,RR,,status,CA,3225
+2026-12-09,UF,RR,,status,PE,3787
+2026-12-09,UF,RR,,status,SU,644
+2026-12-09,UF,RR,,status,__outras__,0
+2026-12-09,UF,RR,,tipo,AST,135
+2026-12-09,UF,RR,,tipo,IRU,30247
+2026-12-09,UF,RR,,tipo,PCT,1
+2026-12-09,UF,RR,,tipo,__outras__,0
+2026-12-09,UF,RR,,total,,30383
+2026-12-09,UF,RS,,condicao,Aguardando análise,676175
+2026-12-09,UF,RS,,condicao,"Aguardando análise, após revisão ou atendimento da notificação",121
+2026-12-09,UF,RS,,condicao,Analisado sem pendências,0
+2026-12-09,UF,RS,,condicao,"Analisado, aguardando atendimento a notificação",343
+2026-12-09,UF,RS,,condicao,"Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",5
+2026-12-09,UF,RS,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012",11
+2026-12-09,UF,RS,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",80
+2026-12-09,UF,RS,,condicao,"Analisado, em regularização ambiental (Lei nº 12.651/2012)",0
+2026-12-09,UF,RS,,condicao,Cancelado por alteração na base de munícipios,0
+2026-12-09,UF,RS,,condicao,Cancelado por decisão administrativa,4155
+2026-12-09,UF,RS,,condicao,Cancelado por decisão judicial,0
+2026-12-09,UF,RS,,condicao,Cancelado por solicitação do proprietário/possuidor,23
+2026-12-09,UF,RS,,condicao,Em análise,127
+2026-12-09,UF,RS,,condicao,__outras__,0
+2026-12-09,UF,RS,,status,AT,675285
+2026-12-09,UF,RS,,status,CA,4178
+2026-12-09,UF,RS,,status,PE,1555
+2026-12-09,UF,RS,,status,SU,22
+2026-12-09,UF,RS,,status,__outras__,0
+2026-12-09,UF,RS,,tipo,AST,470
+2026-12-09,UF,RS,,tipo,IRU,680541
+2026-12-09,UF,RS,,tipo,PCT,29
+2026-12-09,UF,RS,,tipo,__outras__,0
+2026-12-09,UF,RS,,total,,681040
+2026-12-09,UF,SC,,condicao,Aguardando análise,426473
+2026-12-09,UF,SC,,condicao,"Aguardando análise, após revisão ou atendimento da notificação",0
+2026-12-09,UF,SC,,condicao,Analisado sem pendências,42
+2026-12-09,UF,SC,,condicao,"Analisado, aguardando atendimento a notificação",1806
+2026-12-09,UF,SC,,condicao,"Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",3686
+2026-12-09,UF,SC,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012",2614
+2026-12-09,UF,SC,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",0
+2026-12-09,UF,SC,,condicao,"Analisado, em regularização ambiental (Lei nº 12.651/2012)",0
+2026-12-09,UF,SC,,condicao,Cancelado por alteração na base de munícipios,0
+2026-12-09,UF,SC,,condicao,Cancelado por decisão administrativa,2189
+2026-12-09,UF,SC,,condicao,Cancelado por decisão judicial,2
+2026-12-09,UF,SC,,condicao,Cancelado por solicitação do proprietário/possuidor,0
+2026-12-09,UF,SC,,condicao,Em análise,1208
+2026-12-09,UF,SC,,condicao,__outras__,0
+2026-12-09,UF,SC,,status,AT,433249
+2026-12-09,UF,SC,,status,CA,2191
+2026-12-09,UF,SC,,status,PE,2580
+2026-12-09,UF,SC,,status,SU,0
+2026-12-09,UF,SC,,status,__outras__,0
+2026-12-09,UF,SC,,tipo,AST,156
+2026-12-09,UF,SC,,tipo,IRU,437862
+2026-12-09,UF,SC,,tipo,PCT,2
+2026-12-09,UF,SC,,tipo,__outras__,0
+2026-12-09,UF,SC,,total,,438020
+2026-12-09,UF,SE,,condicao,Aguardando análise,122975
+2026-12-09,UF,SE,,condicao,"Aguardando análise, após revisão ou atendimento da notificação",284
+2026-12-09,UF,SE,,condicao,Analisado sem pendências,0
+2026-12-09,UF,SE,,condicao,"Analisado, aguardando atendimento a notificação",1219
+2026-12-09,UF,SE,,condicao,"Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",65
+2026-12-09,UF,SE,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012",10
+2026-12-09,UF,SE,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",44
+2026-12-09,UF,SE,,condicao,"Analisado, em regularização ambiental (Lei nº 12.651/2012)",0
+2026-12-09,UF,SE,,condicao,Cancelado por alteração na base de munícipios,30
+2026-12-09,UF,SE,,condicao,Cancelado por decisão administrativa,560
+2026-12-09,UF,SE,,condicao,Cancelado por decisão judicial,0
+2026-12-09,UF,SE,,condicao,Cancelado por solicitação do proprietário/possuidor,14
+2026-12-09,UF,SE,,condicao,Em análise,279
+2026-12-09,UF,SE,,condicao,__outras__,0
+2026-12-09,UF,SE,,status,AT,124191
+2026-12-09,UF,SE,,status,CA,604
+2026-12-09,UF,SE,,status,PE,629
+2026-12-09,UF,SE,,status,SU,56
+2026-12-09,UF,SE,,status,__outras__,0
+2026-12-09,UF,SE,,tipo,AST,347
+2026-12-09,UF,SE,,tipo,IRU,125127
+2026-12-09,UF,SE,,tipo,PCT,6
+2026-12-09,UF,SE,,tipo,__outras__,0
+2026-12-09,UF,SE,,total,,125480
+2026-12-09,UF,SP,,condicao,Aguardando análise,87524
+2026-12-09,UF,SP,,condicao,"Aguardando análise, após revisão ou atendimento da notificação",45984
+2026-12-09,UF,SP,,condicao,Analisado sem pendências,0
+2026-12-09,UF,SP,,condicao,"Analisado, aguardando atendimento a notificação",144161
+2026-12-09,UF,SP,,condicao,"Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",43812
+2026-12-09,UF,SP,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012",63001
+2026-12-09,UF,SP,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",61308
+2026-12-09,UF,SP,,condicao,"Analisado, em regularização ambiental (Lei nº 12.651/2012)",1429
+2026-12-09,UF,SP,,condicao,Cancelado por alteração na base de munícipios,0
+2026-12-09,UF,SP,,condicao,Cancelado por decisão administrativa,22982
+2026-12-09,UF,SP,,condicao,Cancelado por decisão judicial,22
+2026-12-09,UF,SP,,condicao,Cancelado por solicitação do proprietário/possuidor,1
+2026-12-09,UF,SP,,condicao,Em análise,4459
+2026-12-09,UF,SP,,condicao,__outras__,0
+2026-12-09,UF,SP,,status,AT,449674
+2026-12-09,UF,SP,,status,CA,23005
+2026-12-09,UF,SP,,status,PE,1811
+2026-12-09,UF,SP,,status,SU,193
+2026-12-09,UF,SP,,status,__outras__,0
+2026-12-09,UF,SP,,tipo,AST,1361
+2026-12-09,UF,SP,,tipo,IRU,472970
+2026-12-09,UF,SP,,tipo,PCT,352
+2026-12-09,UF,SP,,tipo,__outras__,0
+2026-12-09,UF,SP,,total,,474683
+2026-12-09,UF,TO,,condicao,Aguardando análise,59653
+2026-12-09,UF,TO,,condicao,"Aguardando análise, após revisão ou atendimento da notificação",0
+2026-12-09,UF,TO,,condicao,Analisado sem pendências,1
+2026-12-09,UF,TO,,condicao,"Analisado, aguardando atendimento a notificação",30586
+2026-12-09,UF,TO,,condicao,"Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",946
+2026-12-09,UF,TO,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012",12012
+2026-12-09,UF,TO,,condicao,"Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",0
+2026-12-09,UF,TO,,condicao,"Analisado, em regularização ambiental (Lei nº 12.651/2012)",0
+2026-12-09,UF,TO,,condicao,Cancelado por alteração na base de munícipios,1
+2026-12-09,UF,TO,,condicao,Cancelado por decisão administrativa,9559
+2026-12-09,UF,TO,,condicao,Cancelado por decisão judicial,0
+2026-12-09,UF,TO,,condicao,Cancelado por solicitação do proprietário/possuidor,15
+2026-12-09,UF,TO,,condicao,Em análise,162
+2026-12-09,UF,TO,,condicao,__outras__,0
+2026-12-09,UF,TO,,status,AT,100688
+2026-12-09,UF,TO,,status,CA,9575
+2026-12-09,UF,TO,,status,PE,1252
+2026-12-09,UF,TO,,status,SU,1420
+2026-12-09,UF,TO,,status,__outras__,0
+2026-12-09,UF,TO,,tipo,AST,504
+2026-12-09,UF,TO,,tipo,IRU,112417
+2026-12-09,UF,TO,,tipo,PCT,14
+2026-12-09,UF,TO,,tipo,__outras__,0
+2026-12-09,UF,TO,,total,,112935

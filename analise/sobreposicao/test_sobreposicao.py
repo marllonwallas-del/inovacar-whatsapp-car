@@ -62,3 +62,19 @@ def test_filtra_tipo_e_cancelados(tmp_path):
         fc['features'].append({'type': 'Feature', 'geometry': mapping(quadrado(-40.5, -9.4, 500)), 'properties': {'cod_imovel': cod, 'tipo_imovel': tipo, 'status_imovel': st, 'm_fiscal': 1}})
     p = tmp_path / 'a.geojson'; p.write_text(json.dumps(fc))
     assert [c for c, _, _ in S.carregar(str(p))] == ['x1']
+
+def test_regra_ou_e_tabela_de_pares(tmp_path):
+    """Regra 'ou' (IN SEMA-MT 4/2023, art. 47, § 1º) conta trecho pequeno em imóvel pequeno; a tabela de pares sai ordenada."""
+    a = quadrado(-40.50, -9.40, 100)                       # ~1 ha
+    lon_b, _, _ = Geod(ellps='WGS84').fwd(-40.50, -9.40, 90, 98)
+    b = quadrado(lon_b, -9.40, 100)                        # 2 m x 100 m = 0,02 ha = 2% do menor
+    fs = [feat('z', a), feat('y', b)]
+    assert S.analisar(fs)['pares_com_sobreposicao'] == 0                                   # 'e': 0,02 ha < 0,1 ha
+    pares = []
+    r = S.analisar(fs, min_ha=0.25, min_frac=0.005, regra='ou', pares_saida=pares)
+    assert r['pares_com_sobreposicao'] == 1 and r['parametros']['regra'] == 'ou'
+    assert pares[0]['cod_a'] == 'y' and pares[0]['cod_b'] == 'z' and pares[0]['classe'] == 'trecho_em_comum'
+    assert abs(pares[0]['area_comum_ha'] - 0.02) < 0.002
+    p = tmp_path / 'p.csv'; S.gravar_pares(str(p), pares)
+    assert p.read_text().splitlines()[0] == ','.join(S.CAMPOS_PARES)
+    with pytest.raises(ValueError): S.analisar(fs, regra='x')

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acessibilidade: Retifica Junto (protótipo)</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <nav class="barra" aria-label="Acessibilidade">
+    <ul>
+      <li><a href="#conteudo" accesskey="1">Ir para o conteúdo <span class="tecla">1</span></a></li>
+      <li><a href="/" accesskey="2">Voltar para a conversa <span class="tecla">2</span></a></li>
+    </ul>
+  </nav>
+  <main id="conteudo" tabindex="-1">
+    <h1>Acessibilidade</h1>
+    <p>Esta página segue o modelo do eMAG 3.1 (cap. 4.5): diz quais recursos de acessibilidade o simulador tem e quais testes foram feitos.</p>
+
+    <h2>Teclas de atalho</h2>
+    <p>Segure a tecla do seu navegador e aperte o número: Alt no Chrome e no Edge (Windows), Alt + Shift no Firefox, Control + Option no Mac.</p>
+    <ul>
+      <li>1: ir para a conversa</li>
+      <li>2: ir para o menu (atalhos do menu)</li>
+      <li>3: ir para o campo de mensagem. O simulador não tem caixa de busca; a consulta pelo código do CAR é feita neste campo.</li>
+      <li>4: ir para o rodapé</li>
+    </ul>
+
+    <h2>Outros recursos</h2>
+    <ul>
+      <li>Botão "Alto contraste" no topo da página. A escolha fica guardada só neste navegador.</li>
+      <li>Tudo funciona só com teclado: Tab para andar, Enter para enviar, Shift + Enter para mudar de linha.</li>
+      <li>As respostas novas são lidas pelo leitor de tela sem precisar mudar de lugar (região de conversa com aviso automático).</li>
+      <li>A página se ajusta a telas de 320 pixels de largura e ao texto ampliado, sem rolagem para o lado.</li>
+      <li>O texto é escrito para ser lido em voz alta: sem emoji, sem tabela.</li>
+    </ul>
+
+    <h2>Testes feitos</h2>
+    <p>Teste automático com axe-core e Lighthouse e verificação manual dos critérios da WCAG 2.2 nível AA e das recomendações do eMAG 3.1. O relatório completo, com data, versão das ferramentas e o que ainda falta, está no arquivo <code>docs/acessibilidade.md</code> do código-fonte.</p>
+    <p>Ainda falta: teste com leitor de tela em celular real, avaliação no ASES e teste com pessoas com deficiência.</p>
+  </main>
+</body>
+</html>

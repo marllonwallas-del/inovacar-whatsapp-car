@@ -1,0 +1,181 @@
+{
+  "data_da_coleta": "2026-12-09",
+  "fonte": "Contagens públicas do SICAR (GeoServer WFS, resultType=hits), coleta diária por UF",
+  "definicao": {
+    "R": "Aguardando análise, após revisão ou atendimento da notificação",
+    "N": "Analisado, aguardando atendimento a notificação",
+    "proxy_resposta_pct": "100 * R / (R + N)",
+    "natureza": "estoque num dia, não fluxo; ver README.md"
+  },
+  "brasil": {
+    "respondidos_R": 134859,
+    "aguardando_resposta_N": 1308452,
+    "proxy_resposta_pct": 9.34,
+    "total_imoveis": 8592590,
+    "ufs_na_coleta": 27
+  },
+  "ufs": {
+    "AC": {
+      "respondidos_R": 0,
+      "aguardando_resposta_N": 2599,
+      "proxy_resposta_pct": 0.0,
+      "total_imoveis": 63364
+    },
+    "AL": {
+      "respondidos_R": 1579,
+      "aguardando_resposta_N": 97237,
+      "proxy_resposta_pct": 1.6,
+      "total_imoveis": 144039
+    },
+    "AM": {
+      "respondidos_R": 973,
+      "aguardando_resposta_N": 24509,
+      "proxy_resposta_pct": 3.82,
+      "total_imoveis": 99130
+    },
+    "AP": {
+      "respondidos_R": 338,
+      "aguardando_resposta_N": 8116,
+      "proxy_resposta_pct": 4.0,
+      "total_imoveis": 17847
+    },
+    "BA": {
+      "respondidos_R": 0,
+      "aguardando_resposta_N": 0,
+      "proxy_resposta_pct": null,
+      "total_imoveis": 1339658
+    },
+    "CE": {
+      "respondidos_R": 21198,
+      "aguardando_resposta_N": 203532,
+      "proxy_resposta_pct": 9.43,
+      "total_imoveis": 410935
+    },
+    "DF": {
+      "respondidos_R": 147,
+      "aguardando_resposta_N": 819,
+      "proxy_resposta_pct": 15.22,
+      "total_imoveis": 21051
+    },
+    "ES": {
+      "respondidos_R": 0,
+      "aguardando_resposta_N": 0,
+      "proxy_resposta_pct": null,
+      "total_imoveis": 131256
+    },
+    "GO": {
+      "respondidos_R": 1169,
+      "aguardando_resposta_N": 19653,
+      "proxy_resposta_pct": 5.61,
+      "total_imoveis": 245947
+    },
+    "MA": {
+      "respondidos_R": 2298,
+      "aguardando_resposta_N": 22996,
+      "proxy_resposta_pct": 9.09,
+      "total_imoveis": 420347
+    },
+    "MG": {
+      "respondidos_R": 12406,
+      "aguardando_resposta_N": 161564,
+      "proxy_resposta_pct": 7.13,
+      "total_imoveis": 1186498
+    },
+    "MS": {
+      "respondidos_R": 2290,
+      "aguardando_resposta_N": 36830,
+      "proxy_resposta_pct": 5.85,
+      "total_imoveis": 90722
+    },
+    "MT": {
+      "respondidos_R": 0,
+      "aguardando_resposta_N": 21107,
+      "proxy_resposta_pct": 0.0,
+      "total_imoveis": 222465
+    },
+    "PA": {
+      "respondidos_R": 0,
+      "aguardando_resposta_N": 264625,
+      "proxy_resposta_pct": 0.0,
+      "total_imoveis": 394132
+    },
+    "PB": {
+      "respondidos_R": 1677,
+      "aguardando_resposta_N": 4471,
+      "proxy_resposta_pct": 27.28,
+      "total_imoveis": 221436
+    },
+    "PE": {
+      "respondidos_R": 337,
+      "aguardando_resposta_N": 404,
+      "proxy_resposta_pct": 45.48,
+      "total_imoveis": 436582
+    },
+    "PI": {
+      "respondidos_R": 31081,
+      "aguardando_resposta_N": 152780,
+      "proxy_resposta_pct": 16.9,
+      "total_imoveis": 338430
+    },
+    "PR": {
+      "respondidos_R": 10977,
+      "aguardando_resposta_N": 23490,
+      "proxy_resposta_pct": 31.85,
+      "total_imoveis": 560016
+    },
+    "RJ": {
+      "respondidos_R": 1599,
+      "aguardando_resposta_N": 30277,
+      "proxy_resposta_pct": 5.02,
+      "total_imoveis": 69556
+    },
+    "RN": {
+      "respondidos_R": 186,
+      "aguardando_resposta_N": 1064,
+      "proxy_resposta_pct": 14.88,
+      "total_imoveis": 118145
+    },
+    "RO": {
+      "respondidos_R": 0,
+      "aguardando_resposta_N": 53672,
+      "proxy_resposta_pct": 0.0,
+      "total_imoveis": 198493
+    },
+    "RR": {
+      "respondidos_R": 215,
+      "aguardando_resposta_N": 592,
+      "proxy_resposta_pct": 26.64,
+      "total_imoveis": 30383
+    },
+    "RS": {
+      "respondidos_R": 121,
+      "aguardando_resposta_N": 343,
+      "proxy_resposta_pct": 26.08,
+      "total_imoveis": 681040
+    },
+    "SC": {
+      "respondidos_R": 0,
+      "aguardando_resposta_N": 1806,
+      "proxy_resposta_pct": 0.0,
+      "total_imoveis": 438020
+    },
+    "SE": {
+      "respondidos_R": 284,
+      "aguardando_resposta_N": 1219,
+      "proxy_resposta_pct": 18.9,
+      "total_imoveis": 125480
+    },
+    "SP": {
+      "respondidos_R": 45984,
+      "aguardando_resposta_N": 144161,
+      "proxy_resposta_pct": 24.18,
+      "total_imoveis": 474683
+    },
+    "TO": {
+      "respondidos_R": 0,
+      "aguardando_resposta_N": 30586,
+      "proxy_resposta_pct": 0.0,
+      "total_imoveis": 112935
+    }
+  }
+}

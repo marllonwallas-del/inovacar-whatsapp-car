@@ -3,30 +3,43 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Assistente CAR (protótipo)</title>
+  <title>Retifica Junto: assistente do CAR (protótipo)</title>
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-  <a class="pular" href="#mensagem">Pular para o campo de mensagem</a>
+  <nav class="barra" aria-label="Acessibilidade">
+    <ul>
+      <li><a href="#conteudo" accesskey="1">Ir para a conversa <span class="tecla">1</span></a></li>
+      <li><a href="#titulo-atalhos" accesskey="2">Ir para o menu <span class="tecla">2</span></a></li>
+      <li><a href="#mensagem" accesskey="3">Ir para o campo de mensagem <span class="tecla">3</span></a></li>
+      <li><a href="#rodape" accesskey="4">Ir para o rodapé <span class="tecla">4</span></a></li>
+      <li><button type="button" id="alto-contraste" aria-pressed="false">Alto contraste</button></li>
+      <li><a href="/acessibilidade.html">Acessibilidade</a></li>
+    </ul>
+  </nav>
   <header>
-    <h1>Assistente CAR</h1>
-    <p>Protótipo de teste. Ajuda a entender o Cadastro Ambiental Rural. Não substitui o app oficial Meu Imóvel Rural.</p>
+    <h1>Retifica Junto</h1>
+    <p>Assistente do CAR, protótipo de teste. Ajuda a entender o Cadastro Ambiental Rural. Não substitui o app oficial Meu Imóvel Rural nem o Portal do CAR. Nada do que você escreve aqui é enviado ao governo.</p>
   </header>
-  <main>
+  <main id="conteudo" tabindex="-1">
     <h2 id="titulo-conversa">Conversa</h2>
-    <ol id="conversa" class="conversa" role="log" aria-live="polite" aria-relevant="additions" aria-labelledby="titulo-conversa"></ol>
+    <div class="conversa-caixa" role="log" aria-live="polite" aria-labelledby="titulo-conversa">
+      <ol id="conversa" class="conversa"></ol>
+    </div>
 
     <form id="formulario" class="formulario" novalidate>
       <label for="mensagem">Sua mensagem</label>
-      <p id="dica" class="dica">Digite um número do menu, o código do CAR ou cole o texto da notificação. Não digite CPF, nome nem telefone.</p>
-      <textarea id="mensagem" name="mensagem" rows="3" aria-describedby="dica" autocomplete="off" required></textarea>
+      <p id="dica" class="dica">Digite um número do menu, o código do CAR ou cole o texto da notificação. Não digite CPF, nome nem telefone. Enter envia; Shift + Enter muda de linha.</p>
+      <p id="erro" class="erro" role="alert"></p>
+      <textarea id="mensagem" name="mensagem" rows="3" aria-describedby="dica erro" autocomplete="off" required></textarea>
       <div class="botoes">
-        <button type="submit">Enviar</button>
+        <button type="submit" id="enviar">Enviar</button>
+        <span id="estado" class="dica" role="status"></span>
       </div>
     </form>
 
     <section aria-labelledby="titulo-atalhos">
-      <h2 id="titulo-atalhos">Atalhos do menu</h2>
+      <h2 id="titulo-atalhos" tabindex="-1">Atalhos do menu</h2>
       <ul class="atalhos">
         <li><button type="button" data-texto="1">1. Ver a situação do meu CAR</button></li>
         <li><button type="button" data-texto="2">2. Entender minha notificação</button></li>
@@ -42,8 +55,9 @@
       <pre id="resumo-tecnico" tabindex="0"></pre>
     </section>
   </main>
-  <footer>
+  <footer id="rodape" tabindex="-1">
     <p>Dados: base pública do SICAR (Serviço Florestal Brasileiro, MGI). Código aberto, licença Apache 2.0.</p>
+    <p>A notificação do CAR só se atende nas plataformas oficiais indicadas pelo MGI, como o Portal do CAR (gov.br/car) e a Caixa Postal gov.br. O atendimento oficial é gratuito.</p>
   </footer>
   <script src="/app.js"></script>
 </body>

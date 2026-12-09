@@ -64,6 +64,26 @@ test('GET / serve o simulador acessível', async () => {
   assert.equal((await pedir('GET', '/app.js')).status, 200);
 });
 
+test('simulador: barra de acessibilidade do eMAG, lista da conversa válida e erro ligado ao campo', async () => {
+  const { texto } = await pedir('GET', '/');
+  // eMAG 1.5: o primeiro link da página leva ao conteúdo; accesskeys sem repetição.
+  assert.match(texto.match(/<a [^>]*>/)[0], /href="#conteudo"/);
+  const teclas = [...texto.matchAll(/accesskey="(\d)"/g)].map((m) => m[1]);
+  assert.deepEqual(teclas, ['1', '2', '3', '4']);
+  // role="log" fica num div em volta da lista, para os <li> continuarem itens de lista (WCAG 1.3.1).
+  assert.match(texto, /<div class="conversa-caixa" role="log"[^>]*>\s*<ol id="conversa"/);
+  assert.doesNotMatch(texto, /<ol[^>]*role=/);
+  // Mensagem de erro anunciada e ligada ao campo (WCAG 3.3.1).
+  assert.match(texto, /<p id="erro" class="erro" role="alert">/);
+  assert.match(texto, /aria-describedby="dica erro"/);
+  assert.match(texto, /id="alto-contraste" aria-pressed="false"/);
+  const css = (await pedir('GET', '/style.css')).texto;
+  assert.match(css, /overflow-wrap: anywhere/); // reflow em 320 px com o código do CAR
+  const a11y = await pedir('GET', '/acessibilidade.html');
+  assert.equal(a11y.status, 200);
+  assert.match(a11y.texto, /<html lang="pt-BR">/);
+});
+
 test('POST /api/chat mantém a sessão pelo sessionId', async () => {
   const r1 = await pedir('POST', '/api/chat', { text: 'oi' });
   assert.equal(r1.status, 200);

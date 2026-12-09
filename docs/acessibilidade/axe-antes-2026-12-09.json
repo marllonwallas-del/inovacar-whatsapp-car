@@ -1,0 +1,217 @@
+{
+  "url": "http://127.0.0.1:3100/",
+  "data": "2026-12-09T10:45:13.133Z",
+  "axe_core": "4.14.1",
+  "chromium": "131.0.6778.33",
+  "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa",
+    "best-practice"
+  ],
+  "estados": {
+    "inicial": {
+      "violacoes": [
+        {
+          "id": "aria-allowed-role",
+          "impacto": "minor",
+          "tags": [],
+          "nos": 1,
+          "alvos": [
+            "#conversa"
+          ]
+        },
+        {
+          "id": "listitem",
+          "impacto": "serious",
+          "tags": [
+            "wcag2a",
+            "wcag131"
+          ],
+          "nos": 4,
+          "alvos": [
+            ".voce",
+            ".bot:nth-child(2)",
+            ".bot:nth-child(3)",
+            ".bot:nth-child(4)"
+          ]
+        }
+      ],
+      "aprovadas": 40,
+      "incompletas": []
+    },
+    "apos_consulta": {
+      "violacoes": [
+        {
+          "id": "aria-allowed-role",
+          "impacto": "minor",
+          "tags": [],
+          "nos": 1,
+          "alvos": [
+            "#conversa"
+          ]
+        },
+        {
+          "id": "listitem",
+          "impacto": "serious",
+          "tags": [
+            "wcag2a",
+            "wcag131"
+          ],
+          "nos": 11,
+          "alvos": [
+            ".voce:nth-child(1)",
+            ".bot:nth-child(2)",
+            ".bot:nth-child(3)",
+            ".bot:nth-child(4)",
+            ".voce:nth-child(5)"
+          ]
+        }
+      ],
+      "aprovadas": 40,
+      "incompletas": []
+    },
+    "com_resumo_tecnico": {
+      "violacoes": [
+        {
+          "id": "aria-allowed-role",
+          "impacto": "minor",
+          "tags": [],
+          "nos": 1,
+          "alvos": [
+            "#conversa"
+          ]
+        },
+        {
+          "id": "listitem",
+          "impacto": "serious",
+          "tags": [
+            "wcag2a",
+            "wcag131"
+          ],
+          "nos": 13,
+          "alvos": [
+            ".voce:nth-child(1)",
+            ".bot:nth-child(2)",
+            ".bot:nth-child(3)",
+            ".bot:nth-child(4)",
+            ".voce:nth-child(5)"
+          ]
+        }
+      ],
+      "aprovadas": 41,
+      "incompletas": []
+    },
+    "estreito_320": {
+      "violacoes": [
+        {
+          "id": "aria-allowed-role",
+          "impacto": "minor",
+          "tags": [],
+          "nos": 1,
+          "alvos": [
+            "#conversa"
+          ]
+        },
+        {
+          "id": "listitem",
+          "impacto": "serious",
+          "tags": [
+            "wcag2a",
+            "wcag131"
+          ],
+          "nos": 11,
+          "alvos": [
+            ".voce:nth-child(1)",
+            ".bot:nth-child(2)",
+            ".bot:nth-child(3)",
+            ".bot:nth-child(4)",
+            ".voce:nth-child(5)"
+          ]
+        }
+      ],
+      "aprovadas": 40,
+      "incompletas": [
+        {
+          "id": "color-contrast",
+          "nos": 1
+        }
+      ]
+    }
+  },
+  "ordem_tab": [
+    {
+      "el": "textarea#mensagem",
+      "nome": "mensagem",
+      "contorno": "3px solid",
+      "visivel": true,
+      "largura": 792,
+      "altura": 107
+    },
+    {
+      "el": "button",
+      "nome": "Enviar",
+      "contorno": "3px solid",
+      "visivel": true,
+      "largura": 92,
+      "altura": 49
+    },
+    {
+      "el": "button",
+      "nome": "1. Ver a situação do meu CAR",
+      "contorno": "3px solid",
+      "visivel": true,
+      "largura": 792,
+      "altura": 49
+    },
+    {
+      "el": "button",
+      "nome": "2. Entender minha notificação",
+      "contorno": "3px solid",
+      "visivel": true,
+      "largura": 792,
+      "altura": 49
+    },
+    {
+      "el": "button",
+      "nome": "3. Por que manter o CAR em dia",
+      "contorno": "3px solid",
+      "visivel": true,
+      "largura": 792,
+      "altura": 49
+    },
+    {
+      "el": "button",
+      "nome": "4. Falar com uma pessoa",
+      "contorno": "3px solid",
+      "visivel": true,
+      "largura": 792,
+      "altura": 49
+    },
+    {
+      "el": "button",
+      "nome": "Voltar ao menu",
+      "contorno": "3px solid",
+      "visivel": true,
+      "largura": 792,
+      "altura": 49
+    }
+  ],
+  "alvos_menores_que_24px": [],
+  "reflow_320": {
+    "largura_documento": 406,
+    "largura_janela": 320,
+    "rolagem_horizontal": true
+  },
+  "zoom_texto_200": {
+    "rolagem_horizontal": true
+  },
+  "resumo": {
+    "violacoes_axe_somadas_nos_estados": 8,
+    "sem_contorno_de_foco": 0,
+    "alvos_pequenos": 0,
+    "reflow_320_ok": false
+  }
+}

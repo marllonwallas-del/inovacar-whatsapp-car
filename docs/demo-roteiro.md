@@ -1,6 +1,6 @@
 # Roteiro de demonstração (vídeo de até 3 minutos)
 
-Atualizado em 09/12/2026: os passos da notificação usam o Portal do CAR (gov.br/car) e a Caixa Postal gov.br, e os textos de benefícios seguem docs/verificacoes-fontes-oficiais.md do InovaCAR.
+Atualizado em 09/12/2026: aviso e lista de vizinhos a partir de `analise/sobreposicao/pares-petrolina.csv`; os passos da notificação usam o Portal do CAR (gov.br/car) e a Caixa Postal gov.br, e os textos de benefícios seguem docs/verificacoes-fontes-oficiais.md do InovaCAR.
 
 Código usado: `PE-2611101-0007F5B68CA341BF9B437615BAC1DC9C`, um imóvel real do recorte público de Petrolina (PE),
 base do SICAR de 08/12/2026. O código do CAR é público e não traz nome nem CPF.
@@ -10,7 +10,8 @@ Como reproduzir: `npm start` e abra http://127.0.0.1:3000 (ou `npm run chat`) e 
 
 ## Pontos para mostrar no vídeo
 1. Aviso de privacidade logo na primeira mensagem.
-2. Consulta pelo código: situação, área, módulos fiscais, pequeno imóvel e a linha "Fonte: base pública do SICAR, data ...".
+2. Consulta pelo código: situação, área, módulos fiscais, pequeno imóvel e a linha "Fonte: base pública do SICAR, data ...", com o aviso de vizinhos com trecho em comum.
+2a. `vizinhos`: lista com hectares e percentual, três caminhos e a carta de vizinhança para imprimir (`/carta.html`).
 3. Notificação colada: um assunto por mensagem, com o que significa, o passo a passo no Portal do CAR ou na Caixa Postal gov.br e quem ajuda de graça.
 4. CPF digitado por engano: o número é apagado e o produtor é avisado.
 5. Falar com uma pessoa: o resumo para o técnico, sem dado pessoal.
@@ -54,11 +55,33 @@ Como reproduzir: `npm start` e abra http://127.0.0.1:3000 (ou `npm run chat`) e 
 > Fonte: base pública do SICAR, data 08/12/2026.
 > Essa consulta não substitui o recibo nem o demonstrativo oficial do CAR.
 
+> Atenção: na base pública, o desenho deste imóvel tem trecho em comum com dois imóveis vizinhos.
+> Isso é só um sinal. Não quer dizer que há erro nem que alguém perdeu terra.
+> Digite vizinhos para ver a lista e o que fazer.
+
 > O que você quer fazer? Responda com o número.
 > 1. Ver a situação do meu CAR
 > 2. Entender minha notificação
 > 3. Por que manter o CAR em dia
 > 4. Falar com uma pessoa
+
+**Produtor:** vizinhos
+
+> Vizinhos com trecho em comum, pela base pública:
+> 1. Código PE-2611101-1D0D47540B264F2183AE47FFF23F1354: 89,7 hectares em comum, 100% do imóvel menor.
+> 2. Código PE-2611101-918B01F0C64142E2B18C53BC37D9941E: 3,2 hectares em comum, 5% do imóvel menor.
+
+> Três caminhos:
+> 1. Conversar com o vizinho. Mostrem a carta um ao outro e vejam juntos onde fica a divisa.
+> 2. Pedir ajuda de graça para conferir o desenho: sindicato rural ou extensão rural.
+> 3. Se o desenho estiver errado, corrigir no Portal do CAR (gov.br/car), com a conta gov.br. Se estiver certo, guardar a carta para explicar quando o órgão perguntar.
+> Nada é enviado ao governo por aqui. A correção do CAR só se faz nas plataformas oficiais.
+
+> Carta de vizinhança para imprimir: /carta.html?codigo=PE-2611101-0007F5B68CA341BF9B437615BAC1DC9C
+
+> Quer outra coisa? Digite menu.
+
+(No vídeo: abrir o link da carta, mostrar a tabela e a versão para imprimir.)
 
 **Produtor:** 2
 
@@ -142,8 +165,9 @@ Resumo que o técnico recebe:
 
 ```
 Pedido XXXXXX, canal demo.
-Assuntos: consulta_car, notificacao, beneficios, falar_com_pessoa.
+Assuntos: consulta_car, vizinhos, notificacao, beneficios, falar_com_pessoa.
 Imóvel PE-2611101-0007F5B68CA341BF9B437615BAC1DC9C: situação AT, Aguardando análise, 1.6309 MF, pequeno imóvel (base 2026-12-08).
+Vizinhos com trecho em comum na base pública: 2.
 Pendências reconhecidas: sobreposicao_imovel, app.
 O produtor digitou um dado pessoal, que foi removido.
 ```
