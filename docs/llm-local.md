@@ -22,7 +22,7 @@ Regras de segurança já aplicadas pelo núcleo:
 - só é chamado no estado MENU, quando nenhuma regra entendeu a mensagem;
 - qualquer intenção fora de `INTENCOES_LLM` (`src/llm/index.js`) é ignorada;
 - erros do adaptador são engolidos e viram "não entendi";
-- o LLM **não escreve** respostas para o produtor. Os textos jurídicos vêm só de `content/*.json`, revisados por pessoas.
+- o LLM **não escreve** respostas para o produtor. Os textos jurídicos vêm só de `content/*.json`, que ainda precisam de revisão jurídica e técnica (o catálogo está marcado `"revisar": true`).
 
 ## Passo a passo
 
