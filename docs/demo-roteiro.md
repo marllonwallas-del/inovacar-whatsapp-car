@@ -21,7 +21,7 @@ Como reproduzir: `npm start` e abra http://127.0.0.1:3000 (ou `npm run chat`) e 
 
 **Produtor:** oi
 
-> Olá! Eu sou o Assistente CAR. Eu ajudo a entender o seu Cadastro Ambiental Rural, o CAR.
+> Olá! Eu sou o Retifica Junto. Eu ajudo a entender o seu Cadastro Ambiental Rural, o CAR.
 > Sou um protótipo de teste. Não substituo o app oficial Meu Imóvel Rural, o MIR.
 
 > Aviso de privacidade.

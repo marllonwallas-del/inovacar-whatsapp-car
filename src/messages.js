@@ -4,7 +4,7 @@ import { porExtenso } from './text.js';
 
 export const M = {
   boasVindas:
-    'Olá! Eu sou o Assistente CAR. Eu ajudo a entender o seu Cadastro Ambiental Rural, o CAR.\n' +
+    'Olá! Eu sou o Retifica Junto. Eu ajudo a entender o seu Cadastro Ambiental Rural, o CAR.\n' +
     'Sou um protótipo de teste. Não substituo o app oficial Meu Imóvel Rural, o MIR.',
   privacidade:
     'Aviso de privacidade.\n' +

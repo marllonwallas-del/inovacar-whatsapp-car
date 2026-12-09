@@ -1,6 +1,6 @@
 # Como plugar um modelo de linguagem local (opcional)
 
-O Assistente CAR funciona **sem LLM**. O núcleo é uma máquina de estados com regras fixas.
+O Retifica Junto funciona **sem LLM**. O núcleo é uma máquina de estados com regras fixas.
 O LLM é só um "plano B" para entender texto livre que as regras não reconheceram.
 
 ## Contrato do adaptador

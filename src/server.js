@@ -123,6 +123,6 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   const assistente = montarAssistente({ logSaida: (l) => console.log(l) });
   assistente.sessoes.iniciarLimpeza();
   criarServidor({ assistente }).listen(porta, host, () => {
-    console.log(`Assistente CAR em http://${host}:${porta}  (fonte: ${process.env.CAR_LIVE === '1' ? 'ao vivo + local' : 'local'})`);
+    console.log(`Retifica Junto em http://${host}:${porta}  (fonte: ${process.env.CAR_LIVE === '1' ? 'ao vivo + local' : 'local'})`);
   });
 }

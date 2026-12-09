@@ -5,7 +5,7 @@ import { montarAssistente } from './app.js';
 
 const assistente = montarAssistente();
 const rl = readline.createInterface({ input: stdin, output: stdout });
-console.log('Assistente CAR no terminal. Digite oi para começar. Ctrl+D para sair.\n');
+console.log('Retifica Junto no terminal. Digite oi para começar. Ctrl+D para sair.\n');
 
 rl.on('close', () => process.exit(0));
 for await (const linha of rl) {
