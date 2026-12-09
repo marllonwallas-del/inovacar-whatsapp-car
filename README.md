@@ -40,7 +40,7 @@ O texto que o produtor escreve não vai para disco; a conversa fica só na memó
 | Linha de base da resposta às notificações, Brasil | 9,34% (134.859 que responderam ÷ 1.443.311 notificados nas duas condições) | `analise/indicador-base/` |
 | Catálogo de pendências | 9 tipos, todos ainda marcados para revisão técnica (`"revisar": true`) | `content/pendencias.json` |
 | Testes do assistente (Node) | 68 passam | `npm test` |
-| Testes das análises (Python) | 10 passam (7 de sobreposição, 3 do indicador) | `python -m pytest analise/sobreposicao analise/indicador-base` |
+| Testes das análises (Python) | 17 passam (7 de sobreposição, 3 do indicador, 7 de notificados) | `python -m pytest analise/sobreposicao analise/indicador-base` |
 | Acessibilidade do simulador | axe-core 4.14.1: 0 violações WCAG 2.2 A/AA em 5 estados da página; Lighthouse 100 | `docs/acessibilidade.md` |
 
 Sobreposição geométrica na base pública é **sinal, não prova**: pode ser erro de desenho, divisa desenhada de
@@ -135,7 +135,7 @@ canal (web, WhatsApp, generic, CLI)
 
 - **Piloto num município sem notificados.** Petrolina tem 0 imóveis em "Analisado, aguardando atendimento a
   notificação" e Pernambuco tem 404 (coleta de 09/12/2026). Os notificados estão sobretudo em PA, CE, MG,
-  PI, SP e AL (`analise/indicador-base/README.md`). Falta medir a sobreposição num município com notificados.
+  PI, SP e AL (`analise/indicador-base/README.md`). A sobreposição foi medida em um município com notificados, São Raimundo Nonato-PI: 86,6% dos 1.503 imóveis notificados têm sobreposição com outro imóvel, contra 39,0% dos demais (`analise/notificados/`).
 - **A base pública não traz o conteúdo das notificações.** Para explicar a notificação, o assistente depende
   do texto que o produtor cola; o classificador é por palavras-chave e pode errar.
 - **A carta não tem mapa do trecho** ainda: a base local do assistente guarda só um centróide, não a geometria.
